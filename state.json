@@ -476,20 +476,6 @@
       "title": "Senior DevOps Engineer - Observability",
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bucharest/Senior-DevOps-Engineer---Observability_R171486"
     },
-    "Adobe:R171487": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.221149+00:00",
-      "location": "2 Locations",
-      "title": "Machine Learning Engineer 3",
-      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Machine-Learning-Engineer-3_R171487-1"
-    },
-    "Adobe:R171493": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.330844+00:00",
-      "location": "Bangalore",
-      "title": "Machine Learning Engineer 3",
-      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Machine-Learning-Engineer-3_R171493-1"
-    },
     "Adobe:R171494": {
       "alerted": false,
       "first_seen": "2026-09-11T09:31:46.961812+00:00",
@@ -1770,41 +1756,6 @@
       "location": "Dallas, Texas, USA",
       "title": "Sr. Technical Account Manager (Strat), Strategic Industries",
       "url": "https://www.amazon.jobs/en/jobs/10512656/sr-technical-account-manager-strat-strategic-industries"
-    },
-    "Amazon:10515707": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.220220+00:00",
-      "location": "Seattle, Washington, USA",
-      "title": "Software Development Engineer, WW Deals and Promotions",
-      "url": "https://www.amazon.jobs/en/jobs/10515707/software-development-engineer-ww-deals-and-promotions"
-    },
-    "Amazon:10515756": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.220136+00:00",
-      "location": "Houston, Texas, USA",
-      "title": "Sr. Delivery Consultant - Migrations, Cloud Platform and Migrations, AWS Professional Services",
-      "url": "https://www.amazon.jobs/en/jobs/10515756/sr-delivery-consultant-migrations-cloud-platform-and-migrations-aws-professional-services"
-    },
-    "Amazon:10515897": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.329399+00:00",
-      "location": "Seattle, Washington, USA",
-      "title": "Principal Applied Scientist, Real-Time Conversational AI , AGI",
-      "url": "https://www.amazon.jobs/en/jobs/10515897/principal-applied-scientist-real-time-conversational-ai-agi"
-    },
-    "Amazon:10515912": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.329488+00:00",
-      "location": "San Francisco, California, USA",
-      "title": "Software Engineer I, Memberships",
-      "url": "https://www.amazon.jobs/en/jobs/10515912/software-engineer-i-memberships"
-    },
-    "Amazon:10515937": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.329556+00:00",
-      "location": "Seattle, Washington, USA",
-      "title": "Business Intel Engineer III , Global Specialty Recruiting",
-      "url": "https://www.amazon.jobs/en/jobs/10515937/business-intel-engineer-iii-global-specialty-recruiting"
     },
     "Amazon:10516058": {
       "alerted": false,
@@ -26327,6 +26278,13 @@
       "title": "ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs",
       "url": "https://www.amazon.jobs/en/jobs/10633456/ml-kernel-performance-engineer-aws-neuron-annapurna-labs"
     },
+    "Amazon:10633461": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.586424+00:00",
+      "location": "Detroit, Michigan, USA",
+      "title": "Software Development Engineer II, Business Data Technologies - Huron",
+      "url": "https://www.amazon.jobs/en/jobs/10633461/software-development-engineer-ii-business-data-technologies-huron"
+    },
     "Amazon:10633466": {
       "alerted": false,
       "first_seen": "2026-12-18T19:49:23.115676+00:00",
@@ -26354,6 +26312,55 @@
       "location": "Bellevue, Washington, USA",
       "title": "Director, Software Development, Agentic Search & Retrieval, AWS OpenSearch",
       "url": "https://www.amazon.jobs/en/jobs/10633610/director-software-development-agentic-search-retrieval-aws-opensearch"
+    },
+    "Amazon:10633637": {
+      "alerted": true,
+      "first_seen": "2026-12-18T23:10:04.586373+00:00",
+      "location": "Bellevue, Washington, USA",
+      "title": "Applied Scientist, Artificial General Intelligence, Frontier AI",
+      "url": "https://www.amazon.jobs/en/jobs/10633637/applied-scientist-artificial-general-intelligence-frontier-ai"
+    },
+    "Amazon:10633686": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.586321+00:00",
+      "location": "Detroit, Michigan, USA",
+      "title": "Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program",
+      "url": "https://www.amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program"
+    },
+    "Amazon:10633694": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.586226+00:00",
+      "location": "San Diego, California, USA",
+      "title": "Jr. Software Development Engineer - San Diego, CA, Jr. Developer Program",
+      "url": "https://www.amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program"
+    },
+    "Amazon:10633697": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.586276+00:00",
+      "location": "Vancouver, British Columbia, CAN",
+      "title": "Jr. Software Development Engineer - Vancouver, BC, Jr. Developer Program",
+      "url": "https://www.amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program"
+    },
+    "Amazon:10633721": {
+      "alerted": true,
+      "first_seen": "2026-12-18T23:10:04.586519+00:00",
+      "location": "Austin, Texas, USA",
+      "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
+      "url": "https://www.amazon.jobs/en/jobs/10633721/software-development-engineer-measurement-ad-tech-and-data-science-mads"
+    },
+    "Amazon:10633736": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.586465+00:00",
+      "location": "Bellevue, Washington, USA",
+      "title": "Software Dev Engineer - II, AZA",
+      "url": "https://www.amazon.jobs/en/jobs/10633736/software-dev-engineer-ii-aza"
+    },
+    "Amazon:10633738": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.586174+00:00",
+      "location": "San Francisco, California, USA",
+      "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+      "url": "https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations"
     },
     "Anthropic:4017331008": {
       "alerted": false,
@@ -27587,34 +27594,6 @@
       "title": "Contract Technical Sourcer",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5249545008"
     },
-    "Anthropic:5250052008": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.227012+00:00",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "title": "Staff+ Security Engineer, Risk Engineering",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5250052008"
-    },
-    "Anthropic:5250063008": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.226315+00:00",
-      "location": "San Francisco, CA | New York City, NY | Washington, DC",
-      "title": "Security Controls Assurance Lead",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5250063008"
-    },
-    "Anthropic:5250091008": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.227620+00:00",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "title": "Staff+ Software Engineer, GRC Platform",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5250091008"
-    },
-    "Anthropic:5250426008": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.225041+00:00",
-      "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
-      "title": "Head of Treasury Strategy & Transformation",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5250426008"
-    },
     "Anthropic:5251609008": {
       "alerted": false,
       "first_seen": "2026-08-28T01:01:23.797564+00:00",
@@ -28777,13 +28756,6 @@
       "title": "Strategic Pursuits Lead, RevOps",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390935008"
     },
-    "Anthropic:5390939008": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.224522+00:00",
-      "location": "San Francisco, CA | New York City, NY",
-      "title": "Head of Sales Strategy, Global GTM",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390939008"
-    },
     "Anthropic:5390952008": {
       "alerted": false,
       "first_seen": "2026-12-04T13:52:05.002029+00:00",
@@ -28825,13 +28797,6 @@
       "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
       "title": "Head of GTM Programs",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390976008"
-    },
-    "Anthropic:5390980008": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.331794+00:00",
-      "location": "San Francisco, CA | New York City, NY",
-      "title": "GTM Programs Manager, AMER",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390980008"
     },
     "Anthropic:5390992008": {
       "alerted": false,
@@ -29035,13 +29000,6 @@
       "location": "San Francisco, CA | New York City, NY | Seattle, WA",
       "title": "User Experience Researcher, Platform",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392007008"
-    },
-    "Anthropic:5392054008": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.225661+00:00",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "title": "Product Designer, Core Apps",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392054008"
     },
     "Anthropic:5392184008": {
       "alerted": false,
@@ -32774,6 +32732,13 @@
       "title": "Corporate Philanthropy Lead, Public Benefit",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480623008"
     },
+    "Anthropic:5480866008": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.591937+00:00",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "title": "Engineering Manager, Access Programs",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480866008"
+    },
     "Anthropic:5480875008": {
       "alerted": false,
       "first_seen": "2026-11-20T20:44:57.189952+00:00",
@@ -34503,6 +34468,13 @@
       "title": "SOX and Internal Audit Lead, IT",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512137008"
     },
+    "Anthropic:5512147008": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.592533+00:00",
+      "location": "Washington, DC",
+      "title": "Recruiter, Public Sector",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512147008"
+    },
     "Anthropic:5512232008": {
       "alerted": false,
       "first_seen": "2026-12-16T22:24:41.215363+00:00",
@@ -34573,12 +34545,26 @@
       "title": "Security Engineer - Threat Intel",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513924008"
     },
+    "Anthropic:5514023008": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593516+00:00",
+      "location": "Lubbock, Texas",
+      "title": "Site Lead, Data Center Security Operations",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008"
+    },
     "Anthropic:5514376008": {
       "alerted": false,
       "first_seen": "2026-12-18T19:49:23.122574+00:00",
       "location": "New York City, NY; San Francisco, CA; Seattle, WA",
       "title": "Contracts Manager",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514376008"
+    },
+    "Anthropic:5514565008": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593045+00:00",
+      "location": "San Francisco, CA",
+      "title": "Research Operations, Security Labs",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514565008"
     },
     "Anthropic:5515203008": {
       "alerted": false,
@@ -36939,27 +36925,6 @@
       "title": "Relationship Banker - Nashville Market",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Nashville/Relationship-Banker---Nashville-Market_26031123"
     },
-    "Bank of America:26031138": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228515+00:00",
-      "location": "Lake Wales",
-      "title": "Relationship Banker - East Lake Wales Financial Center",
-      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Lake-Wales/Relationship-Banker---East-Lake-Wales-Financial-Center_26031138"
-    },
-    "Bank of America:26031140": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228620+00:00",
-      "location": "Brandon",
-      "title": "Relationship Banker - Brandon Financial Center - Bilingual Spanish Required",
-      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Brandon/Relationship-Banker---Brandon-Financial-Center---Bilingual-Spanish-Required_26031140"
-    },
-    "Bank of America:26031141": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228659+00:00",
-      "location": "3 Locations",
-      "title": "Relationship Banker - Pinellas Bradenton Market",
-      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Saint-Petersburg/Relationship-Banker---Pinellas-Bradenton-Market_26031141"
-    },
     "Bank of America:26031142": {
       "alerted": false,
       "first_seen": "2026-10-27T20:37:05.877532+00:00",
@@ -36987,13 +36952,6 @@
       "location": "2 Locations",
       "title": "Relationship Banker - Memphis Market",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Memphis/Relationship-Banker---Memphis-Market_26031147"
-    },
-    "Bank of America:26031163": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228474+00:00",
-      "location": "3 Locations",
-      "title": "Relationship Banker - Bilingual Spanish Language Required",
-      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Kennewick/Relationship-Banker---Bilingual-Spanish-Language-Required_26031163"
     },
     "Bank of America:26031167": {
       "alerted": false,
@@ -37155,13 +37113,6 @@
       "location": "Charlotte",
       "title": "Sr Data Architect -  AI Controls, Governance & Capabilities",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Sr-Data-Architect----AI-Controls--Governance---Capabilities_26031365-2"
-    },
-    "Bank of America:26031370": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228572+00:00",
-      "location": "Dallas",
-      "title": "Financial Solutions Advisor Registration Candidate Consumer Investments - Cedar Springs & Knight Financial Center",
-      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Dallas/Financial-Solutions-Advisor-Registration-Candidate-Consumer-Investments---Cedar-Springs---Knight-Financial-Center_26031370-2"
     },
     "Bank of America:26031375": {
       "alerted": false,
@@ -84168,13 +84119,6 @@
       "title": "Internal Consulting Senior Manager, Vice President",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Internal-Consulting-Senior-Manager--Vice-President_26984511"
     },
-    "Citi:26984516": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.336074+00:00",
-      "location": "Getzville New York United States",
-      "title": "Managers Control Self-Assessment (MCA) Sr. Lead Analyst - SVP",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Getzville-New-York-United-States/Managers-Control-Self-Assessment--MCA--Sr-Lead-Analyst---SVP_26984516-1"
-    },
     "Citi:26984567": {
       "alerted": false,
       "first_seen": "2026-09-01T21:56:17.173491+00:00",
@@ -85897,13 +85841,6 @@
       "title": "BANAMEX ANALISTA DE PREVENCION DE FRAUDES",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-ANALISTA-DE-PREVENCION-DE-FRAUDES_26988351"
     },
-    "Citi:26988366": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228004+00:00",
-      "location": "New York New York United States",
-      "title": "UX Research Lead",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/UX-Research-Lead_26988366"
-    },
     "Citi:26988375": {
       "alerted": false,
       "first_seen": "2026-09-01T16:30:41.855869+00:00",
@@ -86856,20 +86793,6 @@
       "title": "Junior Software Engineer \u2013 Generative AI Platforms",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Junior-Software-Engineer---Generative-AI-Platforms_26989233"
     },
-    "Citi:26989234": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.227971+00:00",
-      "location": "Brooklyn New York United States",
-      "title": "Wealth Relationship Manager - AVP - BROOKLYN",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Brooklyn-New-York-United-States/Wealth-Relationship-Manager---AVP---BROOKLYN_26989234"
-    },
-    "Citi:26989236": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.227888+00:00",
-      "location": "Brooklyn New York United States",
-      "title": "Wealth Relationship Manager - AVP - BROOKLYN",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Brooklyn-New-York-United-States/Wealth-Relationship-Manager---AVP---BROOKLYN_26989236-1"
-    },
     "Citi:26989242": {
       "alerted": false,
       "first_seen": "2026-09-11T17:18:40.968744+00:00",
@@ -87037,13 +86960,6 @@
       "location": "Irving Texas United States",
       "title": "Application Development Tech Lead Analyst, VP",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Application-Development-Tech-Lead-Analyst--VP_26989356"
-    },
-    "Citi:26989362": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228044+00:00",
-      "location": "2 Locations",
-      "title": "Lead Applied AI Engineer for Banking Technology",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jersey-City-New-Jersey-United-States/Lead-Applied-AI-Engineer-for-Banking-Technology_26989362-1"
     },
     "Citi:26989367": {
       "alerted": false,
@@ -87597,13 +87513,6 @@
       "location": "Long Beach California United States",
       "title": "Part- Time Universal Banker (20 Hours), Long Beach Bixby Knolls Branch",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Long-Beach-California-United-States/Part--Time-Universal-Banker--20-Hours---Long-Beach-Bixby-Knolls-Branch_26989755"
-    },
-    "Citi:26989756": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.336116+00:00",
-      "location": "San Carlos California United States",
-      "title": "Part-Time Teller (20 Hours), San Carlos Branch",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/San-Carlos-California-United-States/Part-Time-Teller--20-Hours---San-Carlos-Branch_26989756"
     },
     "Citi:26989759": {
       "alerted": false,
@@ -88585,26 +88494,12 @@
       "title": "Finance Technology Business Architect, Senior Vice President",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Finance-Business-Architect--Senior-Vice-President_26990431-1"
     },
-    "Citi:26990432": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228081+00:00",
-      "location": "Monterrey Nuevo Leon Mexico",
-      "title": "Banamex Servicio a Clientes Afore",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Monterrey-Nuevo-Leon-Mexico/Banamex-Servicio-a-Clientes-Afore_26990432"
-    },
     "Citi:26990433": {
       "alerted": false,
       "first_seen": "2026-09-02T18:38:56.637892+00:00",
       "location": "New York New York United States",
       "title": "Finance Business Architect, Vice President",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Finance-Business-Architect--Vice-President_26990433"
-    },
-    "Citi:26990439": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.227935+00:00",
-      "location": "London  United Kingdom",
-      "title": "AI Product Manager - Business Line Execution (Senior Vice President)",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/AI-Product-Manager---Business-Line-Execution--Senior-Vice-President-_26990439"
     },
     "Citi:26990454": {
       "alerted": false,
@@ -88668,13 +88563,6 @@
       "location": "2 Locations",
       "title": "Applications Development Senior Programmer Analyst - Assistant Vice President",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-Castle-Delaware-United-States/Applications-Development-Senior-Programmer-Analyst---Assistant-Vice-President_26990489"
-    },
-    "Citi:26990492": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.336163+00:00",
-      "location": "New York New York United States",
-      "title": "Investment Banking Senior Analyst / Associate - Debt Capital Markets",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Investment-Banking-Senior-Analyst---Associate---Debt-Capital-Markets_26990492"
     },
     "Citi:26990493": {
       "alerted": false,
@@ -108178,13 +108066,6 @@
       "title": "Product Marketing Manager, Prime & Markets",
       "url": "https://www.coinbase.com/careers/positions/7572514?gh_jid=7572514"
     },
-    "Coinbase:7580292": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.222026+00:00",
-      "location": "Remote - USA",
-      "title": "Senior Staff Software Engineer, Core Automation",
-      "url": "https://www.coinbase.com/careers/positions/7580292?gh_jid=7580292"
-    },
     "Coinbase:7602261": {
       "alerted": false,
       "first_seen": "2026-09-17T19:59:47.022685+00:00",
@@ -108206,13 +108087,6 @@
       "title": "Senior Compliance Associate",
       "url": "https://www.coinbase.com/careers/positions/7611263?gh_jid=7611263"
     },
-    "Coinbase:7629141": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.222883+00:00",
-      "location": "Remote - USA",
-      "title": "Staff Software Engineer, Frontend (Consumer - Advanced Trading)",
-      "url": "https://www.coinbase.com/careers/positions/7629141?gh_jid=7629141"
-    },
     "Coinbase:7652048": {
       "alerted": false,
       "first_seen": "2026-09-18T17:25:56.485076+00:00",
@@ -108227,13 +108101,6 @@
       "title": "Derivative Sales Associate",
       "url": "https://www.coinbase.com/careers/positions/7676009?gh_jid=7676009"
     },
-    "Coinbase:7684298": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.223341+00:00",
-      "location": "Remote - USA",
-      "title": "Staff Software Engineer, Solana Staking Protocol ",
-      "url": "https://www.coinbase.com/careers/positions/7684298?gh_jid=7684298"
-    },
     "Coinbase:7701642": {
       "alerted": false,
       "first_seen": "2026-09-03T10:08:39.424852+00:00",
@@ -108247,13 +108114,6 @@
       "location": "Remote - USA",
       "title": "Senior Software Engineer, Compute Platform",
       "url": "https://www.coinbase.com/careers/positions/7701645?gh_jid=7701645"
-    },
-    "Coinbase:7711287": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.222470+00:00",
-      "location": "Remote - USA",
-      "title": "Senior Staff Software Engineer, Data Platform",
-      "url": "https://www.coinbase.com/careers/positions/7711287?gh_jid=7711287"
     },
     "Coinbase:7724777": {
       "alerted": false,
@@ -108352,13 +108212,6 @@
       "location": "Remote - Bermuda",
       "title": "Operations Manager, Bermuda",
       "url": "https://www.coinbase.com/careers/positions/7927054?gh_jid=7927054"
-    },
-    "Coinbase:7930686": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.221642+00:00",
-      "location": "Remote - Canada",
-      "title": "Senior Software Engineer, Backend (Consumer - Risk)",
-      "url": "https://www.coinbase.com/careers/positions/7930686?gh_jid=7930686"
     },
     "Coinbase:7942306": {
       "alerted": false,
@@ -111572,6 +111425,13 @@
       "location": "Charlotte, NC",
       "title": "Inbound Specialist II, Premium & Wealth",
       "url": "https://www.coinbase.com/careers/positions/8499597?gh_jid=8499597"
+    },
+    "Coinbase:8501912": {
+      "alerted": true,
+      "first_seen": "2026-12-18T23:10:04.584611+00:00",
+      "location": "Remote - USA",
+      "title": "People Operations Associate Generalist",
+      "url": "https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912"
     },
     "Databricks:4513122002": {
       "alerted": false,
@@ -116578,13 +116438,6 @@
       "title": "Strategic Hunter Account Executive",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8737167002"
     },
-    "Databricks:8737171002": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228426+00:00",
-      "location": "London, United Kingdom",
-      "title": "Enterprise Account Executive \u2013 Utilities",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8737171002"
-    },
     "Databricks:8738676002": {
       "alerted": false,
       "first_seen": "2026-08-27T16:24:25.493666+00:00",
@@ -120932,6 +120785,13 @@
       "title": "Staff Business System Analyst, FP&A",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002"
     },
+    "Databricks:8980148002": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.586953+00:00",
+      "location": "Toronto, Canada",
+      "title": "Sr. Forward Deployed Engineer",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980148002"
+    },
     "Databricks:8980150002": {
       "alerted": false,
       "first_seen": "2026-12-15T08:03:11.764746+00:00",
@@ -123326,6 +123186,13 @@
       "title": "Product Manager",
       "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8498130"
     },
+    "Flatiron Health:8498363": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.585723+00:00",
+      "location": "Seattle, Washington",
+      "title": "Detection and Response Engineer",
+      "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8498363"
+    },
     "Flatiron Health:8498364": {
       "alerted": false,
       "first_seen": "2026-12-18T15:16:10.170123+00:00",
@@ -123346,6 +123213,27 @@
       "location": "Remote - US",
       "title": "Associate, Clinical Content - Flatiron Assist Content",
       "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8498605"
+    },
+    "Flatiron Health:8499582": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.585013+00:00",
+      "location": "NY office",
+      "title": "Applied AI Data Scientist",
+      "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8499582"
+    },
+    "Flatiron Health:8499588": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.586120+00:00",
+      "location": "NY office",
+      "title": "Staff Applied AI Data Science Manager",
+      "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8499588"
+    },
+    "Flatiron Health:8501899": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.585362+00:00",
+      "location": "San Francisco, California",
+      "title": "Detection and Response Engineer",
+      "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8501899"
     },
     "JPMorgan Chase:210503426": {
       "alerted": false,
@@ -128407,13 +128295,6 @@
       "location": "Mumbai, Maharashtra, India",
       "title": "Senior Lead Software Engineer Java Spring boor Gen AI",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210765117"
-    },
-    "JPMorgan Chase:210765133": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228695+00:00",
-      "location": "NY, United States",
-      "title": "Software Engineer II (React/Java)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210765133"
     },
     "JPMorgan Chase:210765200": {
       "alerted": false,
@@ -139699,13 +139580,6 @@
       "title": "Document and Business Solutions Operations Supervisor",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784281"
     },
-    "JPMorgan Chase:210784283": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228733+00:00",
-      "location": "Sao Paulo, SP, Brazil",
-      "title": "Transaction Execution Analyst (vaga PCD)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784283"
-    },
     "JPMorgan Chase:210784288": {
       "alerted": false,
       "first_seen": "2026-08-27T16:24:25.513405+00:00",
@@ -139789,20 +139663,6 @@
       "location": "Houston, TX, United States",
       "title": "Lead Software Engineer- Java Full Stack",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784336"
-    },
-    "JPMorgan Chase:210784337": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228788+00:00",
-      "location": "Jersey City, NJ, United States",
-      "title": "Liquidity & Account Solutions- Payments-Business Intelligence & Analytics Data Owner- Executive Director",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784337"
-    },
-    "JPMorgan Chase:210784338": {
-      "alerted": true,
-      "first_seen": "2026-08-26T16:39:10.228838+00:00",
-      "location": "Jersey City, NJ, United States",
-      "title": "Liquidity & Account Solutions- Payments-Business Intelligence & Analytics Data Owner- Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784338"
     },
     "JPMorgan Chase:210784342": {
       "alerted": false,
@@ -141183,13 +141043,6 @@
       "title": "MAP 603 Lead Software Engineer",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784911"
     },
-    "JPMorgan Chase:210784914": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228876+00:00",
-      "location": "Houston, TX, United States",
-      "title": "U.S. Private Bank - AWM Program Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784914"
-    },
     "JPMorgan Chase:210784916": {
       "alerted": false,
       "first_seen": "2026-09-04T17:04:23.084386+00:00",
@@ -141252,13 +141105,6 @@
       "location": "Mint Hill, NC, United States",
       "title": "Associate Banker, 20 Hours, Mint Hill, NC - Clear Creek Crossing Branch",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784930"
-    },
-    "JPMorgan Chase:210784931": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228918+00:00",
-      "location": "Brooklyn, NY, United States",
-      "title": "Experience Design, Vice President- Personalization and Insights",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784931"
     },
     "JPMorgan Chase:210784932": {
       "alerted": false,
@@ -223664,13 +223510,6 @@
       "title": "Senior Full Stack Software Engineer",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/OFallon-Missouri/Senior-Full-Stack-Software-Engineer_R-289068"
     },
-    "Mastercard:R-289079": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.335990+00:00",
-      "location": "Purchase, New York",
-      "title": "Director, Enterprise Strategy",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Director--Enterprise-Strategy_R-289079"
-    },
     "Mastercard:R-289102": {
       "alerted": false,
       "first_seen": "2026-09-01T06:41:24.735875+00:00",
@@ -223698,13 +223537,6 @@
       "location": "2 Locations",
       "title": "Director, People Business Partner, Commercial & New Payment Flows (CNPF)",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/London-England-Angel-Lane/Director--People-Business-Partner--Commercial---New-Payment-Flows--CNPF-_R-289114-1"
-    },
-    "Mastercard:R-289119": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.336027+00:00",
-      "location": "San Francisco, California",
-      "title": "AI Strategic Partnerships, Director",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/San-Francisco-California/AI-Strategic-Partnerships--Director_R-289119"
     },
     "Mastercard:R-289122": {
       "alerted": false,
@@ -223775,13 +223607,6 @@
       "location": "O'Fallon, Missouri",
       "title": "Principal Software Engineer",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/OFallon-Missouri/Principal-Software-Engineer_R-289170"
-    },
-    "Mastercard:R-289176": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.335953+00:00",
-      "location": "Mexico City, Mexico",
-      "title": "VP - Services Business Development",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Mexico-City-Mexico/VP---Services-Business-Development_R-289176"
     },
     "Mastercard:R-289181": {
       "alerted": false,
@@ -223901,13 +223726,6 @@
       "location": "Purchase, New York",
       "title": "Manager, Accounting & Financial Reporting",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Manager--Accounting---Financial-Reporting_R-289248"
-    },
-    "Mastercard:R-289252": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.227847+00:00",
-      "location": "Purchase, New York",
-      "title": "Director, Product Solutions & Enablement \u2013 SME Commercial Payments",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Director--Product-Solutions---Enablement---SME-Commercial-Payments_R-289252"
     },
     "Mastercard:R-289255": {
       "alerted": false,
@@ -235900,13 +235718,6 @@
       "title": "Director, QA Engineer",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Alpharetta-Georgia-United-States-of-America/Director--QA-Engineer_JR042778"
     },
-    "Morgan Stanley:JR042785": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.330879+00:00",
-      "location": "Seattle, Washington, United States of America",
-      "title": "Client Service Associate",
-      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Seattle-Washington-United-States-of-America/Client-Service-Associate_JR042785"
-    },
     "Morgan Stanley:JR042787": {
       "alerted": true,
       "first_seen": "2026-09-04T21:41:10.612007+00:00",
@@ -236004,13 +235815,6 @@
       "location": "Los Gatos, California, United States of America",
       "title": "Client Relationship Analyst",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Los-Gatos-California-United-States-of-America/Client-Relationship-Analyst_JR042865"
-    },
-    "Morgan Stanley:JR042888": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.330965+00:00",
-      "location": "Washington, District of Columbia, United States of America",
-      "title": "Private Wealth Management Registered Client Service Associate",
-      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Washington-District-of-Columbia-United-States-of-America/Private-Wealth-Management-Registered-Client-Service-Associate_JR042888-1"
     },
     "Morgan Stanley:JR042909": {
       "alerted": false,
@@ -240261,13 +240065,6 @@
       "title": "Operations Transformation - Vice President -  Change, Analytics & Strategy",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Operations-Transformation---Vice-President----Change--Analytics---Strategy_PT-JR030592"
     },
-    "Morgan Stanley:PT-JR030709": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.221185+00:00",
-      "location": "New York, New York, United States of America",
-      "title": "Network Engineer",
-      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Network-Engineer_PT-JR030709"
-    },
     "Morgan Stanley:PT-JR033220": {
       "alerted": false,
       "first_seen": "2026-11-06T16:57:51.952380+00:00",
@@ -240645,13 +240442,6 @@
       "location": "New York, New York, United States of America",
       "title": "Structured Solutions Analyst",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Structured-Solutions-Analyst_PT-JR040636-1"
-    },
-    "Morgan Stanley:PT-JR040684": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.330921+00:00",
-      "location": "Dallas, Texas, United States of America",
-      "title": "Global Financial Crimes Client Risk Unit Associate",
-      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Dallas-Texas-United-States-of-America/Global-Financial-Crimes-Client-Risk-Unit-Associate_PT-JR040684-1"
     },
     "Morgan Stanley:PT-JR040698": {
       "alerted": false,
@@ -245237,13 +245027,6 @@
       "location": "US, CA, Santa Clara",
       "title": "ODM Business Operations Manager",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ODM-Business-Operations-Manager_JR2006561"
-    },
-    "NVIDIA:JR2006812": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.331057+00:00",
-      "location": "6 Locations",
-      "title": "Senior Libraries Engineer \u2013 AI and HPC",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Remote/Senior-Libraries-Engineer---AI-and-HPC_JR2006812"
     },
     "NVIDIA:JR2007175": {
       "alerted": false,
@@ -250424,13 +250207,6 @@
       "location": "Israel, Yokneam",
       "title": "Software Performance Engineer",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Performance-Engineer_JR2024413"
-    },
-    "NVIDIA:JR2024421": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.331012+00:00",
-      "location": "US, CA, Santa Clara",
-      "title": "Principal Block-File Storage Software Engineer, Linux - DGX Cloud",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Block-File-Storage-Software-Engineer--Linux---DGX-Cloud_JR2024421"
     },
     "NVIDIA:JR2024423": {
       "alerted": false,
@@ -263760,13 +263536,6 @@
       "title": "Forward Deployed Software Engineer - SF",
       "url": "https://jobs.ashbyhq.com/openai/00207abc-49b7-465c-a219-f7c1140f8047"
     },
-    "OpenAI:002c6146-f1bf-4653-8929-8112b577837b": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.332888+00:00",
-      "location": "San Francisco",
-      "title": "Global Mobility Manager, Strategic Initiatives",
-      "url": "https://jobs.ashbyhq.com/openai/002c6146-f1bf-4653-8929-8112b577837b"
-    },
     "OpenAI:004959f2-4993-4671-be57-a9034c5427a9": {
       "alerted": false,
       "first_seen": "2026-11-13T01:28:05.104052+00:00",
@@ -264180,6 +263949,13 @@
       "title": "Core Startups, Account Director",
       "url": "https://jobs.ashbyhq.com/openai/0c190360-7ba6-423d-94da-5ffa33e4ddf3"
     },
+    "OpenAI:0c3aa73b-88a5-4d1d-bdab-aea49e214b95": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.591479+00:00",
+      "location": "Singapore",
+      "title": "AI Support Engineer, Ads - Singapore (Weekend Shift)",
+      "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95"
+    },
     "OpenAI:0ca02747-5c97-432b-95c5-4b9099bce992": {
       "alerted": true,
       "first_seen": "2026-10-22T06:40:07.857198+00:00",
@@ -264522,6 +264298,13 @@
       "location": "San Francisco",
       "title": "Research Scientist / Research Engineer, Search - Knowledge Graphs",
       "url": "https://jobs.ashbyhq.com/openai/1441816f-6429-426e-8f6d-8e5930a818f9"
+    },
+    "OpenAI:14494e4c-59a1-4d79-a757-2d203bb7e8e1": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.590263+00:00",
+      "location": "Dublin, Ireland",
+      "title": "AI Support Engineer, Ads - Dublin (Weekend Shift)",
+      "url": "https://jobs.ashbyhq.com/openai/14494e4c-59a1-4d79-a757-2d203bb7e8e1"
     },
     "OpenAI:144b12f3-5821-4727-a266-b5ed9ff46fd2": {
       "alerted": false,
@@ -265699,13 +265482,6 @@
       "title": "Manufacturing Quality Engineer, Data Center Equipment",
       "url": "https://jobs.ashbyhq.com/openai/2df14230-1cb5-4727-a34e-f480303e4212"
     },
-    "OpenAI:2df4df3a-7ac6-42f2-b8ec-d471627a80c8": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.334345+00:00",
-      "location": "San Francisco",
-      "title": "Business Operations Manager, Business Marketing ",
-      "url": "https://jobs.ashbyhq.com/openai/2df4df3a-7ac6-42f2-b8ec-d471627a80c8"
-    },
     "OpenAI:2e127590-8604-4901-ac38-8dfd8e9e255f": {
       "alerted": false,
       "first_seen": "2026-10-06T23:20:57.279718+00:00",
@@ -265726,6 +265502,13 @@
       "location": "San Francisco",
       "title": "Engineering Leader, Agent Kernel",
       "url": "https://jobs.ashbyhq.com/openai/2eb52315-a00b-4322-a3c8-dc722f08f8ad"
+    },
+    "OpenAI:2ed0de51-45ce-49fa-a8c0-1d11cf0731cd": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.589148+00:00",
+      "location": "San Francisco",
+      "title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
+      "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd"
     },
     "OpenAI:2ee19240-419a-479a-a00e-72436ae2b27a": {
       "alerted": false,
@@ -265964,13 +265747,6 @@
       "location": "San Francisco",
       "title": "Service Designer, Intelligence & Investigations",
       "url": "https://jobs.ashbyhq.com/openai/33250b88-936a-4994-950c-fc5fe346446c"
-    },
-    "OpenAI:333ebd68-cc1d-4706-8d0a-07f3e50d7bfd": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.334859+00:00",
-      "location": "San Francisco",
-      "title": "Partner Marketing Manager, Technology Partners & ISVs",
-      "url": "https://jobs.ashbyhq.com/openai/333ebd68-cc1d-4706-8d0a-07f3e50d7bfd"
     },
     "OpenAI:3359a138-2a17-4f9f-be79-f17268f5c8c1": {
       "alerted": false,
@@ -266385,13 +266161,6 @@
       "title": "Technical Sourcer, Applied Engineering Leadership",
       "url": "https://jobs.ashbyhq.com/openai/3e3389b0-c723-4500-b154-f329fee00e74"
     },
-    "OpenAI:3ed37e51-40dc-4d17-8219-d3500af8892c": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.335416+00:00",
-      "location": "San Francisco",
-      "title": "Resource Manager, Business Marketing ",
-      "url": "https://jobs.ashbyhq.com/openai/3ed37e51-40dc-4d17-8219-d3500af8892c"
-    },
     "OpenAI:3ee8aeab-aef0-44f7-918f-a0d6ca2fa928": {
       "alerted": false,
       "first_seen": "2026-11-19T23:17:19.720448+00:00",
@@ -266657,6 +266426,13 @@
       "location": "Tokyo, Japan",
       "title": "Applied AI Engineer - Tokyo",
       "url": "https://jobs.ashbyhq.com/openai/4762783e-61e1-4d36-af1d-8dee3c5f70e2"
+    },
+    "OpenAI:47664555-5e33-4232-803d-db45dc10e7d1": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.589872+00:00",
+      "location": "US - Remote",
+      "title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
+      "url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1"
     },
     "OpenAI:484da208-177b-4625-a490-01beb68bf63a": {
       "alerted": false,
@@ -267000,13 +266776,6 @@
       "location": "San Francisco",
       "title": "GTM Strategy & Operations, Strategic Programs",
       "url": "https://jobs.ashbyhq.com/openai/513e213c-2cb1-40d2-950d-3919ff5a68b5"
-    },
-    "OpenAI:51977acc-b1f8-48af-bde6-95ddba936d65": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.333337+00:00",
-      "location": "New York City",
-      "title": "Forward Deployed Engineer (FDE), Legal-NYC",
-      "url": "https://jobs.ashbyhq.com/openai/51977acc-b1f8-48af-bde6-95ddba936d65"
     },
     "OpenAI:51b17595-3a70-43be-a333-3a3952303284": {
       "alerted": false,
@@ -268429,13 +268198,6 @@
       "title": "Engineering Manager, Robotics Embedded Systems",
       "url": "https://jobs.ashbyhq.com/openai/70cfa7de-bf97-41e3-9784-8e123439a1d8"
     },
-    "OpenAI:70d5259a-f18c-4595-bf52-ec03eeeeac4c": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.223742+00:00",
-      "location": "San Francisco",
-      "title": "Product Manager, Multimodal Safety",
-      "url": "https://jobs.ashbyhq.com/openai/70d5259a-f18c-4595-bf52-ec03eeeeac4c"
-    },
     "OpenAI:70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b": {
       "alerted": false,
       "first_seen": "2026-11-13T16:42:27.864001+00:00",
@@ -268554,13 +268316,6 @@
       "location": "Seattle",
       "title": "Software Engineer, Full-Stack - Core Experimentation",
       "url": "https://jobs.ashbyhq.com/openai/73e56947-5d8b-414d-a0ac-9dc9b04e2406"
-    },
-    "OpenAI:73f27385-2b31-49da-bc57-92e6f194c73e": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.333821+00:00",
-      "location": "San Francisco",
-      "title": "Partner Marketing Manager, AWS",
-      "url": "https://jobs.ashbyhq.com/openai/73f27385-2b31-49da-bc57-92e6f194c73e"
     },
     "OpenAI:73fdf2c0-4318-4b13-addc-b66bc1308ba4": {
       "alerted": false,
@@ -269016,6 +268771,20 @@
       "location": "San Francisco",
       "title": "Account Director, Tech ",
       "url": "https://jobs.ashbyhq.com/openai/7e62a05e-2e43-4b95-bde7-34efa8d82c5f"
+    },
+    "OpenAI:7e83adcc-3816-4ba2-8a9a-80f954b408c1": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.589506+00:00",
+      "location": "New York City",
+      "title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
+      "url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1"
+    },
+    "OpenAI:7f34040e-6963-42bc-be3b-c022e6e205b5": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.588743+00:00",
+      "location": "San Francisco",
+      "title": "Sustaining Test Engineer",
+      "url": "https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5"
     },
     "OpenAI:7f4c5eef-37f9-4454-a1fb-ef1e66b075d9": {
       "alerted": false,
@@ -269801,6 +269570,13 @@
       "title": "Researcher, Alignment",
       "url": "https://jobs.ashbyhq.com/openai/941bad28-7abe-43c7-b20a-2bc7e5b3c6e8"
     },
+    "OpenAI:942a1e32-4026-43eb-a802-f4a807a424b5": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.591060+00:00",
+      "location": "Dublin, Ireland",
+      "title": "AI Support Engineer, Ads - Dublin",
+      "url": "https://jobs.ashbyhq.com/openai/942a1e32-4026-43eb-a802-f4a807a424b5"
+    },
     "OpenAI:9471b38b-f65c-4a01-9626-bd33fca90f1d": {
       "alerted": false,
       "first_seen": "2026-09-12T00:07:34.194024+00:00",
@@ -270073,6 +269849,13 @@
       "location": "San Francisco",
       "title": "Service Designer, Support",
       "url": "https://jobs.ashbyhq.com/openai/98cdff28-940d-48e8-b1d7-a0df38dd16d8"
+    },
+    "OpenAI:98df5ca2-a026-409e-aa00-b23e147580ee": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.588426+00:00",
+      "location": "Poland - Remote",
+      "title": "Account Director, Central and Eastern Europe / Ukraine",
+      "url": "https://jobs.ashbyhq.com/openai/98df5ca2-a026-409e-aa00-b23e147580ee"
     },
     "OpenAI:98f65aa5-0f19-4942-9296-63382883dc55": {
       "alerted": false,
@@ -270507,6 +270290,13 @@
       "location": "Washington, DC",
       "title": "Cyber Enablement Lead, Government ",
       "url": "https://jobs.ashbyhq.com/openai/a244270d-9308-4124-82d5-9c0b91eae1f2"
+    },
+    "OpenAI:a2e1c212-4512-4261-a653-73c22e38eea9": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.587890+00:00",
+      "location": "San Francisco",
+      "title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9"
     },
     "OpenAI:a36322aa-829e-47b0-821d-d15a40733b83": {
       "alerted": false,
@@ -273707,6 +273497,13 @@
       "title": "Product Evals Engineer, ChatGPT Learning",
       "url": "https://jobs.ashbyhq.com/openai/ef828b89-41ed-4cde-96a9-94ffe5770d4c"
     },
+    "OpenAI:ef8f230d-8d8a-4899-870e-4b5675311d4e": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.587512+00:00",
+      "location": "Singapore",
+      "title": "Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10",
+      "url": "https://jobs.ashbyhq.com/openai/ef8f230d-8d8a-4899-870e-4b5675311d4e"
+    },
     "OpenAI:efa4ffde-fc8e-4ec7-a31f-77b22f07bcfb": {
       "alerted": false,
       "first_seen": "2026-12-03T02:59:54.045950+00:00",
@@ -273720,13 +273517,6 @@
       "location": "San Francisco",
       "title": "Product Manager, Frontier Risks Safety",
       "url": "https://jobs.ashbyhq.com/openai/efae0a22-24d6-4562-834c-1110c5e7677b"
-    },
-    "OpenAI:efed424b-e025-400f-8ac3-73e962b85751": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.332440+00:00",
-      "location": "San Francisco",
-      "title": "Operating Systems Engineer | Consumer Devices",
-      "url": "https://jobs.ashbyhq.com/openai/efed424b-e025-400f-8ac3-73e962b85751"
     },
     "OpenAI:effa8b95-3b2d-4f57-8fcd-b3c9b3c142ba": {
       "alerted": false,
@@ -273798,13 +273588,6 @@
       "title": "Enterprise Security Engineer, Vulnerability Management",
       "url": "https://jobs.ashbyhq.com/openai/f2d8ed04-3c2f-4298-832b-dda7e1644c1b"
     },
-    "OpenAI:f352f3e4-491c-4f6a-a7b6-68292283702d": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.335910+00:00",
-      "location": "San Francisco",
-      "title": "Partner Marketing Manager, GCP & Oracle",
-      "url": "https://jobs.ashbyhq.com/openai/f352f3e4-491c-4f6a-a7b6-68292283702d"
-    },
     "OpenAI:f363932f-2820-4056-9786-14cb697f4a93": {
       "alerted": false,
       "first_seen": "2026-11-03T21:40:32.349684+00:00",
@@ -273825,6 +273608,13 @@
       "location": "San Francisco",
       "title": "Software Engineer, GPT Infrastructure",
       "url": "https://jobs.ashbyhq.com/openai/f3ddd41c-541f-485e-90d6-86c26e018e9f"
+    },
+    "OpenAI:f3eb3180-aba2-42a6-bad7-3f3404fb7b3e": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.590672+00:00",
+      "location": "Singapore",
+      "title": "AI Support Engineer, Ads - Singapore",
+      "url": "https://jobs.ashbyhq.com/openai/f3eb3180-aba2-42a6-bad7-3f3404fb7b3e"
     },
     "OpenAI:f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092": {
       "alerted": false,
@@ -274595,6 +274385,13 @@
       "location": "Tokyo, Tokyo Prefecture, Japan",
       "title": "Customer Counsel Specialist",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Tokyo-Tokyo-Prefecture-Japan/Customer-Counsel-Specialist_R0137254"
+    },
+    "PayPal:R0137261": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.595000+00:00",
+      "location": "Tokyo, Tokyo Prefecture, Japan",
+      "title": "Compliance Manager, Risk Management",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Tokyo-Tokyo-Prefecture-Japan/Compliance-Manager--Risk-Management_R0137261"
     },
     "PayPal:R0137264": {
       "alerted": false,
@@ -277669,6 +277466,13 @@
       "title": "Legal Counsel, Commercial",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Legal-Counsel--Commercial_R0138339"
     },
+    "PayPal:R0138340": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594748+00:00",
+      "location": "Bangalore, Karnataka, India",
+      "title": "Sr Data Scientist",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Data-Scientist_R0138340-1"
+    },
     "PayPal:R0138343": {
       "alerted": false,
       "first_seen": "2026-10-07T16:24:12.313911+00:00",
@@ -278187,6 +277991,13 @@
       "title": "Senior Manager, Payments Oversight (EU Entity)",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Luxembourg-City-Luxembourg-Luxembourg/Senior-Manager--Payments-Oversight--EU-Entity-_R0138506"
     },
+    "PayPal:R0138510": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594674+00:00",
+      "location": "Bangalore, Karnataka, India",
+      "title": "Senior Software Engineer",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1"
+    },
     "PayPal:R0138518": {
       "alerted": false,
       "first_seen": "2026-10-30T20:12:06.368110+00:00",
@@ -278256,6 +278067,13 @@
       "location": "3 Locations",
       "title": "Senior Lead Product Manager, Risk Decisioning Platform",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Senior-Lead-Product-Manager--Risk-Decisioning-Platform_R0138532-1"
+    },
+    "PayPal:R0138533": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594431+00:00",
+      "location": "New York City, New York, United States of America",
+      "title": "Director, Global Head of AML & Digital Currency Oversight",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Director--Compliance_R0138533"
     },
     "PayPal:R0138534": {
       "alerted": false,
@@ -278592,6 +278410,13 @@
       "location": "5 Locations",
       "title": "Sr Legal Counsel",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Washington-DC-District-of-Columbia-United-States-of-America/Sr-Legal-Counsel_R0138644"
+    },
+    "PayPal:R0138645": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594648+00:00",
+      "location": "Bangalore, Karnataka, India",
+      "title": "Sr Software Engineer",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1"
     },
     "PayPal:R0138648": {
       "alerted": false,
@@ -279159,6 +278984,13 @@
       "location": "Bangalore, Karnataka, India",
       "title": "Staff Software Engineer - Python, AWS",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Staff-Software-Engineer---Python--AWS_R0139080"
+    },
+    "PayPal:R0139087": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594774+00:00",
+      "location": "Bangalore, Karnataka, India",
+      "title": "Sr Software Engineer, Python",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Python_R0139087-1"
     },
     "PayPal:R0139095": {
       "alerted": false,
@@ -279825,6 +279657,20 @@
       "title": "Payment Network Rule Manager, Acquiring",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Manager--Risk-Management_R0139344"
     },
+    "PayPal:R0139346": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594586+00:00",
+      "location": "Dublin, County Dublin, Ireland",
+      "title": "Senior Analyst \u2013 Card Payments Oversight",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Dublin-County-Dublin-Ireland/Senior-Analyst---Card-Payments-Oversight_R0139346"
+    },
+    "PayPal:R0139347": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594622+00:00",
+      "location": "Dublin, County Dublin, Ireland",
+      "title": "Senior Analyst, Financial Crime",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Dublin-County-Dublin-Ireland/Senior-Analyst--Financial-Crime_R0139347"
+    },
     "PayPal:R0139348": {
       "alerted": false,
       "first_seen": "2026-11-25T11:27:52.142566+00:00",
@@ -279929,6 +279775,13 @@
       "location": "2 Locations",
       "title": "Lead Product Manager, Loyalty in New Markets",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Lead-Product-Manager--Loyalty-in-New-Markets_R0139371"
+    },
+    "PayPal:R0139384": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594833+00:00",
+      "location": "Chennai, Tamil Nadu, India",
+      "title": "Sr Software Engineer",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139384"
     },
     "PayPal:R0139385": {
       "alerted": false,
@@ -280119,12 +279972,33 @@
       "title": "Sr Data Scientist",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0139502"
     },
+    "PayPal:R0139513": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594971+00:00",
+      "location": "Bangalore, Karnataka, India",
+      "title": "Software Engineer",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139513"
+    },
     "PayPal:R0139515": {
       "alerted": false,
       "first_seen": "2026-12-16T14:51:21.402806+00:00",
       "location": "San Jose, California, United States of America",
       "title": "Sr Analyst, Business Operations",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Analyst--Business-Operations_R0139515-1"
+    },
+    "PayPal:R0139520": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594070+00:00",
+      "location": "2 Locations",
+      "title": "Staff Data Scientist",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Data-Scientist_R0139520-1"
+    },
+    "PayPal:R0139530": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594455+00:00",
+      "location": "7 Locations",
+      "title": "Sr Manager, AML",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Sr-Manager--Compliance_R0139530"
     },
     "PayPal:R0139535": {
       "alerted": false,
@@ -280140,6 +280014,13 @@
       "title": "Director, Solutions Partner",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Toronto-Ontario-Canada/Director--Solutions-Partner_R0139543-1"
     },
+    "PayPal:R0139546": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594477+00:00",
+      "location": "7 Locations",
+      "title": "Manager, AML",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Manager--Compliance_R0139546-1"
+    },
     "PayPal:R0139549": {
       "alerted": false,
       "first_seen": "2026-12-09T01:56:55.293071+00:00",
@@ -280153,6 +280034,13 @@
       "location": "2 Locations",
       "title": "Manager, Business Operations",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Manager--Business-Operations_R0139553-1"
+    },
+    "PayPal:R0139556": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594399+00:00",
+      "location": "7 Locations",
+      "title": "Manager, Sanctions",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Manager--Sanctions_R0139556"
     },
     "PayPal:R0139560": {
       "alerted": false,
@@ -280168,12 +280056,54 @@
       "title": "Legal Counsel, Merchant Checkout",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Berlin-Berlin-Germany/Legal-Counsel--Merchant-Checkout_R0139567-1"
     },
+    "PayPal:R0139579": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594808+00:00",
+      "location": "Central Singapore, Singapore",
+      "title": "AML Compliance Specialist/Mgr (DPT- Digital Assets/Crypto)",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/AML-Compliance-Specialist-Mgr--DPT--Digital-Assets-Crypto-_R0139579"
+    },
+    "PayPal:R0139580": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594919+00:00",
+      "location": "Central Singapore, Singapore",
+      "title": "Snr Analyst, AML/ CFT Advisory Compliance",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Snr-Analyst--AML--CFT-Advisory-Compliance_R0139580"
+    },
+    "PayPal:R0139581": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594890+00:00",
+      "location": "Central Singapore, Singapore",
+      "title": "Snr Analyst, AML Controls Compliance",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Snr-Analyst--AML-Controls-Compliance_R0139581-1"
+    },
+    "PayPal:R0139582": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594861+00:00",
+      "location": "Central Singapore, Singapore",
+      "title": "Snr Manager, AML Compliance Program",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Snr-Manager--AML-Compliance-Program_R0139582"
+    },
     "PayPal:R0139591": {
       "alerted": false,
       "first_seen": "2026-12-16T14:51:21.402512+00:00",
       "location": "Tokyo, Tokyo Prefecture, Japan",
       "title": "Sr Account Representative, Large Enterprise, New Logo",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Tokyo-Tokyo-Prefecture-Japan/Sr-Account-Representative--Large-Enterprise--New-Logo_R0139591"
+    },
+    "PayPal:R0139594": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594375+00:00",
+      "location": "2 Locations",
+      "title": "Sr Software Engineer, Back End",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer--Back-End_R0139594-1"
+    },
+    "PayPal:R0139615": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.595029+00:00",
+      "location": "3 Locations",
+      "title": "Senior Software Engineer, Python Backend",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Senior-Software-Engineer--Python-Backend_R0139615"
     },
     "PayPal:R0139616": {
       "alerted": false,
@@ -280196,12 +280126,40 @@
       "title": "Director, Bank Controller",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Northern-California-United-States-of-America-Virtual/Director--Bank-Controller_R0139634"
     },
+    "PayPal:R0139635": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594258+00:00",
+      "location": "Scottsdale, Arizona, United States of America",
+      "title": "Privacy Compliance Analyst",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Privacy-Compliance-Analyst_R0139635"
+    },
+    "PayPal:R0139636": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594347+00:00",
+      "location": "2 Locations",
+      "title": "Manager, Financial Planning & Analysis",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Manager--Financial-Planning---Analysis_R0139636"
+    },
+    "PayPal:R0139637": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594319+00:00",
+      "location": "2 Locations",
+      "title": "Sr Analyst, Financial Planning & Analysis",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Sr-Analyst--Financial-Planning---Analysis_R0139637-1"
+    },
     "PayPal:R0139639": {
       "alerted": false,
       "first_seen": "2026-12-16T14:51:21.402915+00:00",
       "location": "Chennai, Tamil Nadu, India",
       "title": "Data Science Intern",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639"
+    },
+    "PayPal:R0139659": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594180+00:00",
+      "location": "Mexico City, Ciudad de Mexico, Mexico",
+      "title": "Sr Manager, Compliance Investigations",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Mexico-City-Ciudad-de-Mexico-Mexico/Sr-Manager--Compliance-Investigations_R0139659"
     },
     "PayPal:R0139674": {
       "alerted": false,
@@ -280231,12 +280189,33 @@
       "title": "Director, Experience Design",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Director--Experience-Design_R0139677"
     },
+    "PayPal:R0139678": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594207+00:00",
+      "location": "San Jose, California, United States of America",
+      "title": "Staff Software Engineer- Backend",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer--Backend_R0139678"
+    },
     "PayPal:R0139680": {
       "alerted": false,
       "first_seen": "2026-12-17T15:26:56.275312+00:00",
       "location": "New York City, New York, United States of America",
       "title": "Sr Staff Experience Designer",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Sr-Staff-Experience-Designer_R0139680"
+    },
+    "PayPal:R0139691": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594233+00:00",
+      "location": "San Jose, California, United States of America",
+      "title": "Sr Backend Engineer - Java",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer---Java_R0139691"
+    },
+    "PayPal:R0139692": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594097+00:00",
+      "location": "San Jose, California, United States of America",
+      "title": "Sr Backend Engineer - Java",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer---Java_R0139692"
     },
     "PayPal:R0139694": {
       "alerted": false,
@@ -280251,6 +280230,20 @@
       "location": "2 Locations",
       "title": "Staff Software Engineer (iOS)",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Staff-Software-Engineer--iOS-_R0139710"
+    },
+    "PayPal:R0139725": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594724+00:00",
+      "location": "Chennai, Tamil Nadu, India",
+      "title": "Sr Software Engineer",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139725"
+    },
+    "PayPal:R0139727": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594699+00:00",
+      "location": "Chennai, Tamil Nadu, India",
+      "title": "Sr Software Engineer",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139727-1"
     },
     "PayPal:R0139730": {
       "alerted": false,
@@ -280279,6 +280272,27 @@
       "location": "New York City, New York, United States of America",
       "title": "Senior Manager Product Growth - Offers",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Sr-Manager--GTM_R0139761"
+    },
+    "PayPal:R0139763": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594551+00:00",
+      "location": "2 Locations",
+      "title": "Account Executive, Ad Sales",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Account-Executive--Ad-Sales_R0139763"
+    },
+    "PayPal:R0139764": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594503+00:00",
+      "location": "2 Locations",
+      "title": "Account Executive, Ad Sales",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Account-Executive--Ad-Sales_R0139764"
+    },
+    "PayPal:R0139765": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594527+00:00",
+      "location": "2 Locations",
+      "title": "Account Executive, Ad Sales",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Account-Executive--Ad-Sales_R0139765-1"
     },
     "PayPal:R0139775": {
       "alerted": false,
@@ -280322,12 +280336,33 @@
       "title": "Sr Software Engineer - Android",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Sr-Software-Engineer---Android_R0139799"
     },
+    "PayPal:R0139808": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594150+00:00",
+      "location": "Guatemala (Virtual)",
+      "title": "Xoom Product Manager",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Guatemala-Virtual/Xoom-Product-Manager_R0139808"
+    },
+    "PayPal:R0139809": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594125+00:00",
+      "location": "Guatemala (Virtual)",
+      "title": "Sr Staff Experience Designer Xoom",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Guatemala-Virtual/Sr-Staff-Experience-Designer-Xoom_R0139809"
+    },
     "PayPal:R0139812": {
       "alerted": false,
       "first_seen": "2026-12-17T23:14:37.909777+00:00",
       "location": "Paris, France",
       "title": "Manager, MLRO",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Paris-France/Manager--MLRO_R0139812"
+    },
+    "PayPal:R0139818": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594289+00:00",
+      "location": "4 Locations",
+      "title": "Sr Account Manager, Large Enterprise Commercial",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Sr-Account-Manager--Large-Enterprise-Commercial_R0139818-1"
     },
     "PayPal:R0139821": {
       "alerted": false,
@@ -280342,6 +280377,13 @@
       "location": "3 Locations",
       "title": "Director, Experience Design",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Director--Experience-Design_R0139822"
+    },
+    "PayPal:R0139839": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.594946+00:00",
+      "location": "Central Singapore, Singapore",
+      "title": "Staff Cybersecurity Threat Analyst",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Staff-Cybersecurity-Threat-Analyst_R0139839"
     },
     "PayPal:R0139840": {
       "alerted": false,
@@ -280776,6 +280818,13 @@
       "location": "San Francisco",
       "title": "Member of Technical Staff (Software Engineer, API Platform)",
       "url": "https://jobs.ashbyhq.com/perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516"
+    },
+    "Perplexity AI:3fbe6afb-ef01-470f-92ad-ed77aab0b7cd": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.587131+00:00",
+      "location": "San Francisco",
+      "title": "Strategic Account Executive",
+      "url": "https://jobs.ashbyhq.com/Perplexity/3fbe6afb-ef01-470f-92ad-ed77aab0b7cd"
     },
     "Perplexity AI:4014cd23-8155-49b3-a3c8-d1b3a7e75460": {
       "alerted": false,
@@ -281673,13 +281722,6 @@
       "title": "IP Paralegal",
       "url": "https://jobs.ashbyhq.com/perplexity/e03bf342-0407-45aa-b084-9aaf6939eea5"
     },
-    "Perplexity AI:e0e8188a-9c92-4795-82a5-7384f1b25bc7": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.227795+00:00",
-      "location": "San Francisco",
-      "title": "Commercial Account Executive",
-      "url": "https://jobs.ashbyhq.com/perplexity/e0e8188a-9c92-4795-82a5-7384f1b25bc7"
-    },
     "Perplexity AI:e148b984-eafe-48fa-a679-78a55d371f37": {
       "alerted": false,
       "first_seen": "2026-11-17T02:47:56.781247+00:00",
@@ -281869,13 +281911,6 @@
       "title": "Berufsanw\u00e4rter (w/m/d) in der Steuerberatung",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Vienna/Associate-Berufsanwrter--w-m-d--in-der-Steuerberatung_125990WD"
     },
-    "PwC (Campus):126606WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T15:52:48.246180+00:00",
-      "location": "Wien - Donau-City-Stra\u00dfe 7",
-      "title": "Praktikant (w/m/d) in der Wirtschaftspr\u00fcfung",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Wien---Donau-City-Strae-7/Praktikant--w-m-d--in-der-Wirtschaftsprfung_126606WD"
-    },
     "PwC (Campus):126739WD": {
       "alerted": false,
       "first_seen": "2026-10-09T18:56:32.000468+00:00",
@@ -282064,13 +282099,6 @@
       "location": "3 Locations",
       "title": "Technology EPM Junior Consultant - Internship - TRIVENETO (Treviso, Rubano, Verona)",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Treviso/Advisory-Intern-Consultant---Technology-EPM---EST--Treviso--Rubano--Verona-_610467WD"
-    },
-    "PwC (Campus):612888WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T15:52:48.246138+00:00",
-      "location": "Luxembourg",
-      "title": "Financial Services Consultant (m/f/d)",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Luxembourg/Financial-Services-Consultant--German-Speaking----Senior--Associate_612888WD"
     },
     "PwC (Campus):614688WD": {
       "alerted": false,
@@ -283787,27 +283815,6 @@
       "title": "Janvier 2027 - Certification CPA - Co-op - 4 mois - Ville de Qu\u00e9bec",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Qubec-City/Janvier-2027---Certification-CPA---Co-op---4-mois---Ville-de-Qubec_748575WD-1"
     },
-    "PwC (Campus):748630WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.229180+00:00",
-      "location": "Winnipeg",
-      "title": "January 2027 - Assurance CPA - Co-op - 4 months - Winnipeg",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Winnipeg/January-2027---Assurance-CPA---Co-op---4-months---Winnipeg_748630WD"
-    },
-    "PwC (Campus):748636WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.229137+00:00",
-      "location": "Winnipeg",
-      "title": "May 2027 - Assurance CPA - Summer Internship/Co-op - Winnipeg",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Winnipeg/May-2027---Assurance-CPA---Summer-Internship-Co-op---Winnipeg_748636WD"
-    },
-    "PwC (Campus):748639WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.229094+00:00",
-      "location": "Winnipeg",
-      "title": "September 2027 - Assurance CPA - Full time - Winnipeg",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Winnipeg/September-2027---Assurance-CPA---Full-time---Winnipeg_748639WD"
-    },
     "PwC (Campus):748734WD": {
       "alerted": false,
       "first_seen": "2026-10-28T21:23:03.625094+00:00",
@@ -284011,13 +284018,6 @@
       "title": "Septembre 2027 - Informations financi\u00e8res et conformit\u00e9 CPA - Temps plein - Ville de Qu\u00e9bec",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Qubec-City/Septembre-2027---Informations-financires-et-conformit-CPA---Temps-plein---Ville-de-Qubec_753316WD"
     },
-    "PwC (Campus):753322WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.229053+00:00",
-      "location": "Winnipeg",
-      "title": "September 2027 - Financial Reporting & Tax Compliance (CPA) - Full-time - Winnipeg",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Winnipeg/September-2027---Financial-Reporting---Tax-Compliance--CPA----Full-time---Winnipeg_753322WD-1"
-    },
     "PwC (Campus):753347WD": {
       "alerted": false,
       "first_seen": "2026-08-31T18:14:11.442719+00:00",
@@ -284031,13 +284031,6 @@
       "location": "Qu\u00e9bec City",
       "title": "Septembre 2027 - Services fiscaux CPA - Temps plein - Ville de Qu\u00e9bec",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Qubec-City/Septembre-2027---Services-fiscaux-CPA---Temps-plein---Ville-de-Qubec_753351WD-2"
-    },
-    "PwC (Campus):753354WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.229005+00:00",
-      "location": "Winnipeg",
-      "title": "September 2027 - Tax (CPA) - Full-time - Winnipeg",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Winnipeg/September-2027---Tax--CPA----Full-time---Winnipeg_753354WD"
     },
     "PwC (Campus):753356WD": {
       "alerted": false,
@@ -284311,13 +284304,6 @@
       "location": "Vienna",
       "title": "Digital Lending Business Analyst (w/m/d) Domain Expert - Technology Consulting",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Vienna/Digital-Lending-Business-Analyst--w-m-d--Domain-Expert---Technology-Consulting_754868WD"
-    },
-    "PwC (Campus):754960WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.228964+00:00",
-      "location": "Winnipeg",
-      "title": "September 2027 - Risk Services (CPA) - 4 month Co-op - Winnipeg",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Winnipeg/September-2027---Risk-Services--CPA----4-month-Co-op---Winnipeg_754960WD"
     },
     "PwC (Campus):754977WD": {
       "alerted": false,
@@ -295778,13 +295764,6 @@
       "title": "IN_Senior Associate_MLOps Lead_GCC_Advisory_Hyderabad",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Hyderabad---Salarpuria/IN-Manager-Data-Scientist-D-A-Advisory-Hyderabad_744369WD-1"
     },
-    "PwC (Experienced):744378WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.229224+00:00",
-      "location": "Montreal",
-      "title": "SAP S/4HANA Data Management, Senior Manager (Bilingual FR/EN)",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Montreal/SAP-S-4HANA-Data-Management--Senior-Manager--Bilingual-FR-EN-_744378WD"
-    },
     "PwC (Experienced):744379WD": {
       "alerted": false,
       "first_seen": "2026-11-05T22:23:22.690647+00:00",
@@ -298080,20 +298059,6 @@
       "location": "Z\u00fcrich",
       "title": "FY27 - ASR - ASR FS ZH Bnk - Z\u00fcrich - Senior Manager - Start 01.10.2026",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Zrich/FY27---ASR---ASR-FS-ZH-Bnk---Zrich---Senior-Manager---Start-01102026_755233WD"
-    },
-    "PwC (Experienced):755234WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.229269+00:00",
-      "location": "7 Locations",
-      "title": "Mened\u017cer/Mened\u017cerka | International VAT Compliance",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Wrocaw/Meneder-Menederka---International-VAT-Compliance_755234WD-1"
-    },
-    "PwC (Experienced):755238WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.229337+00:00",
-      "location": "Wroc\u0142aw",
-      "title": "Mened\u017cer/Mened\u017cerka | VAT Advisory",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Wrocaw/Meneder-Menederka---VAT-Advisory_755238WD"
     },
     "PwC (Experienced):755248WD": {
       "alerted": false,
@@ -319767,13 +319732,6 @@
       "title": "Software Engineering PMTS",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR356125"
     },
-    "Salesforce:JR356128": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.330712+00:00",
-      "location": "New York - New York",
-      "title": "Manager, Office of the Chief Information Security Officer (OCISO)",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Manager--Office-of-the-Chief-Information-Security-Officer--OCISO-_JR356128"
-    },
     "Salesforce:JR356207": {
       "alerted": false,
       "first_seen": "2026-08-31T18:14:11.425596+00:00",
@@ -319955,13 +319913,6 @@
       "location": "India - Hyderabad",
       "title": "Software Engineering MTS",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR356688"
-    },
-    "Salesforce:JR356705": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.330641+00:00",
-      "location": "Argentina - Buenos Aires",
-      "title": "AI Software Engineer MTS",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Argentina---Buenos-Aires/AI-Software-Engineer-MTS_JR356705"
     },
     "Salesforce:JR356730": {
       "alerted": false,
@@ -320249,13 +320200,6 @@
       "location": "Mexico - Mexico City",
       "title": "Account Executive CBU",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Mexico---Mexico-City/Account-Executive-CBU_JR357270"
-    },
-    "Salesforce:JR357277": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.220262+00:00",
-      "location": "Ireland - Dublin",
-      "title": "Associate Brand Manager",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Associate-Brand-Manager_JR357277"
     },
     "Salesforce:JR357286": {
       "alerted": false,
@@ -320579,20 +320523,6 @@
       "title": "GovCloud Software Engineer",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/GovCloud-Software-Engineer_JR357681"
     },
-    "Salesforce:JR357686": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.220337+00:00",
-      "location": "Ontario - Remote",
-      "title": "RVP, Sales",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ontario---Remote/RVP--Sales_JR357686"
-    },
-    "Salesforce:JR357687": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.330752+00:00",
-      "location": "Ontario - Remote",
-      "title": "Named Account Executive - Public Sector",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ontario---Remote/Named-Account-Executive---Public-Sector_JR357687-1"
-    },
     "Salesforce:JR357692": {
       "alerted": false,
       "first_seen": "2026-08-28T01:01:23.782345+00:00",
@@ -320620,20 +320550,6 @@
       "location": "Brazil - Remote",
       "title": "Technical Architect",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Brazil---Remote/Technical-Architect_JR357707"
-    },
-    "Salesforce:JR357712": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.330807+00:00",
-      "location": "Ireland - Dublin",
-      "title": "Qualified Success Architect / Sr. Success Architect - Italian, French, or German speaking",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Qualified-Success-Architect---Sr-Success-Architect---Italian--French--or-German-speaking_JR357712"
-    },
-    "Salesforce:JR357713": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.330601+00:00",
-      "location": "3 Locations",
-      "title": "Qualified Success Architect / Sr. Success Architect",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Canada---Toronto/Qualified-Success-Architect---Sr-Success-Architect_JR357713"
     },
     "Salesforce:JR357716": {
       "alerted": false,
@@ -334250,6 +334166,13 @@
       "title": "Product Enablement Senior Analyst",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Mexico---Mexico-City/Product-Enablement-Senior-Analyst_JR367469"
     },
+    "Salesforce:JR367488": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593674+00:00",
+      "location": "Texas - Austin",
+      "title": "Enterprise Account Executive",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Texas---Austin/Enterprise-Account-Executive_JR367488"
+    },
     "Salesforce:JR367490": {
       "alerted": false,
       "first_seen": "2026-12-17T02:38:12.476086+00:00",
@@ -337519,6 +337442,13 @@
       "title": "ECS Account Executive - Denmark",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Denmark---Copenhagen/ECS-Account-Executive---Denmark_JR370357"
     },
+    "Salesforce:JR370366": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593610+00:00",
+      "location": "France - Paris",
+      "title": "Senior Success Architect - Marketing cloud",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Senior-Success-Architect---Marketing-cloud_JR370366"
+    },
     "Salesforce:JR370375": {
       "alerted": false,
       "first_seen": "2026-12-06T23:34:57.583151+00:00",
@@ -338513,6 +338443,20 @@
       "title": "Analyst, Sales Strategy (AMER)",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Analyst--Sales-Strategy--AMER-_JR372166"
     },
+    "Salesforce:JR372169": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593923+00:00",
+      "location": "Virginia - Mclean",
+      "title": "Analyst, Central Strategy - GPS",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Analyst--Central-Strategy---GPS_JR372169"
+    },
+    "Salesforce:JR372170": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593894+00:00",
+      "location": "Virginia - Mclean",
+      "title": "Senior Analyst, Central Strategy - GPS",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Virginia---Mclean/Senior-Analyst--Central-Strategy---GPS_JR372170"
+    },
     "Salesforce:JR372173": {
       "alerted": false,
       "first_seen": "2026-12-15T08:03:11.782404+00:00",
@@ -338765,6 +338709,13 @@
       "title": "Director of Product Management, Salesforce Core CRM Platform",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497"
     },
+    "Salesforce:JR372506": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593548+00:00",
+      "location": "Indiana - Indianapolis",
+      "title": "Digital Marketing Sr. Analyst - AMER",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Digital-Marketing-Sr-Analyst---AMER_JR372506-1"
+    },
     "Salesforce:JR372522": {
       "alerted": false,
       "first_seen": "2026-12-18T15:16:10.175406+00:00",
@@ -338947,6 +338898,13 @@
       "title": "Principal Software Engineer - Edge Network",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer---Edge-Network_JR372807"
     },
+    "Salesforce:JR372808": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593707+00:00",
+      "location": "2 Locations",
+      "title": "Summer 2027 Intern - Product & Program Management",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1"
+    },
     "Salesforce:JR372837": {
       "alerted": false,
       "first_seen": "2026-12-18T19:49:23.123238+00:00",
@@ -339009,6 +338967,13 @@
       "location": "Belgium - Brussels",
       "title": "Forward Deployed Engineer - Belgium",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Belgium---Brussels/Forward-Deployed-Engineer---Belgium_JR372980"
+    },
+    "Salesforce:JR372982": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593863+00:00",
+      "location": "Argentina - Buenos Aires",
+      "title": "Named Account Executive",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Argentina---Buenos-Aires/Named-Account-Executive_JR372982"
     },
     "Salesforce:JR373014": {
       "alerted": false,
@@ -339115,12 +339080,75 @@
       "title": "Senior Manager, Software Engineering",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Germany---Berlin/Senior-Manager--Software-Engineering_JR373246"
     },
+    "Salesforce:JR373254": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593836+00:00",
+      "location": "Ireland - Dublin",
+      "title": "Senior Product Manager",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Senior-Product-Manager_JR373254"
+    },
+    "Salesforce:JR373256": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593785+00:00",
+      "location": "United Kingdom - London",
+      "title": "Senior Product Manager",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Senior-Product-Manager_JR373256"
+    },
+    "Salesforce:JR373257": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593810+00:00",
+      "location": "Ireland - Dublin",
+      "title": "Product Manager",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Product-Manager_JR373257"
+    },
     "Salesforce:JR373259": {
       "alerted": false,
       "first_seen": "2026-12-18T19:49:23.123007+00:00",
       "location": "United Kingdom - London",
       "title": "Software Engineering LMTS",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR373259"
+    },
+    "Salesforce:JR373261": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593978+00:00",
+      "location": "Illinois - Chicago",
+      "title": "Business Consultant 7",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago/Business-Consultant-7_JR373261"
+    },
+    "Salesforce:JR373264": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593759+00:00",
+      "location": "United Kingdom - London",
+      "title": "Customer Success Lead",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Customer-Success-Lead_JR373264"
+    },
+    "Salesforce:JR373266": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593952+00:00",
+      "location": "United Kingdom - London",
+      "title": "Senior Manager, Systems Engineering",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Senior-Manager--Systems-Engineering_JR373266-1"
+    },
+    "Salesforce:JR373268": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593734+00:00",
+      "location": "United Kingdom - London",
+      "title": "Software Engineering LMTS",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR373268"
+    },
+    "Salesforce:JR373270": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593646+00:00",
+      "location": "California - San Francisco",
+      "title": "Forward Deployed Engineer Senior",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Forward-Deployed-Engineer-Senior_JR373270"
+    },
+    "Salesforce:JR373320": {
+      "alerted": false,
+      "first_seen": "2026-12-18T23:10:04.593579+00:00",
+      "location": "New York - New York",
+      "title": "Senior Director, Influencer and Social Strategy",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Senior-Director--Influencer-and-Social-Strategy_JR373320"
     },
     "Scale AI:4282118005": {
       "alerted": false,
@@ -341698,13 +341726,6 @@
       "title": "Full Stack Engineer, Growth",
       "url": "https://stripe.com/jobs/search?gh_jid=7964956"
     },
-    "Stripe:7967356": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.220764+00:00",
-      "location": "Mexico City",
-      "title": "Program Manager, Commercial Solutions",
-      "url": "https://stripe.com/jobs/search?gh_jid=7967356"
-    },
     "Stripe:7967890": {
       "alerted": false,
       "first_seen": "2026-10-20T16:56:15.508472+00:00",
@@ -343399,13 +343420,6 @@
       "title": "Strategic Business Performance, Central Strategy & Operations",
       "url": "https://stripe.com/jobs/search?gh_jid=8155580"
     },
-    "Stripe:8155639": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.330554+00:00",
-      "location": "SF, Seattle, NYC, Chicago",
-      "title": "Enterprise Services Manager, Professional Services Sales",
-      "url": "https://stripe.com/jobs/search?gh_jid=8155639"
-    },
     "Stripe:8156996": {
       "alerted": false,
       "first_seen": "2026-12-16T22:24:41.207408+00:00",
@@ -343420,13 +343434,6 @@
       "title": "Head of Grower Sales, Billing",
       "url": "https://stripe.com/jobs/search?gh_jid=8156998"
     },
-    "Stripe:8157823": {
-      "alerted": false,
-      "first_seen": "2026-08-26T18:22:24.329951+00:00",
-      "location": "Atlanta, GA; Chicago, IL",
-      "title": "Credit Operations Analyst",
-      "url": "https://stripe.com/jobs/search?gh_jid=8157823"
-    },
     "Stripe:8157838": {
       "alerted": false,
       "first_seen": "2026-09-01T01:29:29.561070+00:00",
@@ -343440,13 +343447,6 @@
       "location": "US-Remote, Chicago, Atlanta",
       "title": "GTM Recruiting Manager",
       "url": "https://stripe.com/jobs/search?gh_jid=8158086"
-    },
-    "Stripe:8158090": {
-      "alerted": false,
-      "first_seen": "2026-08-26T16:39:10.221111+00:00",
-      "location": "Mexico City",
-      "title": "Risk Operations Associate, Partner Risk Operations (CDMX)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8158090"
     },
     "Stripe:8158092": {
       "alerted": false,
