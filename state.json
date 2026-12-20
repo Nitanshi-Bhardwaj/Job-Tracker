@@ -1778,13 +1778,6 @@
       "title": "Sr. Director, Planning, Strategy & Operation",
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--Planning--Strategy---Operation_R174305"
     },
-    "Amazon:10512656": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.499859+00:00",
-      "location": "Dallas, Texas, USA",
-      "title": "Sr. Technical Account Manager (Strat), Strategic Industries",
-      "url": "https://www.amazon.jobs/en/jobs/10512656/sr-technical-account-manager-strat-strategic-industries"
-    },
     "Amazon:10517003": {
       "alerted": false,
       "first_seen": "2026-08-28T01:01:23.781237+00:00",
@@ -26228,6 +26221,13 @@
       "location": "Arlington, Virginia, USA",
       "title": "Forward Deployed Engineer, AWS Forward Deployed Engineering, National Government",
       "url": "https://www.amazon.jobs/en/jobs/10633948/forward-deployed-engineer-aws-forward-deployed-engineering-national-government"
+    },
+    "Amazon:10633977": {
+      "alerted": false,
+      "first_seen": "2026-12-20T14:42:22.091899+00:00",
+      "location": "Haifa, Haifa, ISR",
+      "title": "Embedded Software Engineer, SRD Annapurna Labs",
+      "url": "https://www.amazon.jobs/en/jobs/10633977/embedded-software-engineer-srd-annapurna-labs"
     },
     "Anthropic:4017331008": {
       "alerted": false,
@@ -218540,6 +218540,34 @@
       "title": "Wealth Management Solutions, Trust & Estates - Estate Officer, Vice President",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210818883"
     },
+    "JPMorgan Chase:210818969": {
+      "alerted": false,
+      "first_seen": "2026-12-20T14:42:22.091960+00:00",
+      "location": "San Diego, CA, United States",
+      "title": "TEST REQ - DO NOT APPLY (US)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210818969"
+    },
+    "JPMorgan Chase:210818970": {
+      "alerted": false,
+      "first_seen": "2026-12-20T14:42:22.091997+00:00",
+      "location": "United Kingdom",
+      "title": "TEST REQ - DO NOT APPLY (UK)",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210818970"
+    },
+    "JPMorgan Chase:210818972": {
+      "alerted": false,
+      "first_seen": "2026-12-20T14:42:22.092034+00:00",
+      "location": "San Diego, CA, United States",
+      "title": "Business Validation Only - DO NOT APPLY",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210818972"
+    },
+    "JPMorgan Chase:210818973": {
+      "alerted": false,
+      "first_seen": "2026-12-20T14:42:22.092071+00:00",
+      "location": "San Diego, CA, United States",
+      "title": "DO NOT APPLY - PIPELINE BUS Validation",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210818973"
+    },
     "Jane Street:4273643002": {
       "alerted": false,
       "first_seen": "2026-11-13T01:28:05.123049+00:00",
@@ -341796,13 +341824,6 @@
       "title": "Product Manager, Link - Local Payment Methods",
       "url": "https://stripe.com/jobs/search?gh_jid=7981330"
     },
-    "Stripe:7981587": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.500582+00:00",
-      "location": "MX- Mexico City",
-      "title": "Operations Associate - Product Support Operations (CDMX)",
-      "url": "https://stripe.com/jobs/search?gh_jid=7981587"
-    },
     "Stripe:7982720": {
       "alerted": false,
       "first_seen": "2026-12-16T14:51:21.391931+00:00",
@@ -343140,13 +343161,6 @@
       "title": "Account Executive, AI Sales",
       "url": "https://stripe.com/jobs/search?gh_jid=8138044"
     },
-    "Stripe:8139535": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.501185+00:00",
-      "location": "Dublin",
-      "title": "Sales Development Representative (French Fluency)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8139535"
-    },
     "Stripe:8139711": {
       "alerted": false,
       "first_seen": "2026-09-02T11:19:11.951990+00:00",
@@ -343209,13 +343223,6 @@
       "location": "San Francisco, Seattle, New York",
       "title": "Staff Software Engineer, Link - Bank Connections",
       "url": "https://stripe.com/jobs/search?gh_jid=8142952"
-    },
-    "Stripe:8143073": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.500916+00:00",
-      "location": "US-NYC; US-San Francisco",
-      "title": "Partner Development Manager, Global Money Management",
-      "url": "https://stripe.com/jobs/search?gh_jid=8143073"
     },
     "Stripe:8143563": {
       "alerted": false,
@@ -343426,13 +343433,6 @@
       "location": "Chicago",
       "title": "Account Executive, SMB (Grower)",
       "url": "https://stripe.com/jobs/search?gh_jid=8156996"
-    },
-    "Stripe:8156998": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.500194+00:00",
-      "location": "New York, San Francisco, Chicago, Seattle",
-      "title": "Head of Grower Sales, Billing",
-      "url": "https://stripe.com/jobs/search?gh_jid=8156998"
     },
     "Stripe:8157838": {
       "alerted": false,
