@@ -371,13 +371,6 @@
       "title": "Photoshop Software Development Engineer - C++/GPU imaging",
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Photoshop-Software-Development-Engineer---C---GPU-imaging_R171156"
     },
-    "Adobe:R171192": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885531+00:00",
-      "location": "2 Locations",
-      "title": "LOA & Benefits Program Manager US & Canada",
-      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/US---Canada-Benefits-Program-Manager_R171192"
-    },
     "Adobe:R171207": {
       "alerted": false,
       "first_seen": "2026-10-30T15:51:11.905782+00:00",
@@ -391,6 +384,13 @@
       "location": "Noida",
       "title": "Software Development Engineer",
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer_R171208-1"
+    },
+    "Adobe:R171220": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.667908+00:00",
+      "location": "San Jose",
+      "title": "Director and Associate General Counsel, Corporate Legal",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director-and-Associate-General-Counsel--Corporate-Legal_R171220"
     },
     "Adobe:R171262": {
       "alerted": false,
@@ -454,6 +454,20 @@
       "location": "San Jose",
       "title": "Forward Deployed Engineer",
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Forward-Deployed-Engineer_R171447-1"
+    },
+    "Adobe:R171448": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.667953+00:00",
+      "location": "San Jose",
+      "title": "Head of Technical Accounting and External Reporting, ESG Controller",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Director-of-Technical-Accounting-and-External-Reporting--ESG-Controller_R171448"
+    },
+    "Adobe:R171470": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.667864+00:00",
+      "location": "San Francisco",
+      "title": "Senior Software Development Engineer",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/Senior-Software-Development-Engineer_R171470"
     },
     "Adobe:R171485": {
       "alerted": false,
@@ -1743,19 +1757,33 @@
       "title": "GEO Domain Expert\u00a0",
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Basel/GEO-Domain-Expert-_R174213"
     },
+    "Adobe:R174296": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.667823+00:00",
+      "location": "Remote Alberta",
+      "title": "Sr Instructor",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Remote-Alberta/Sr-Instructor_R174296"
+    },
+    "Adobe:R174304": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668029+00:00",
+      "location": "2 Locations",
+      "title": "Sr. Director, Corporate Marketing",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--Corporate-Marketing_R174304"
+    },
+    "Adobe:R174305": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.667993+00:00",
+      "location": "2 Locations",
+      "title": "Sr. Director, Planning, Strategy & Operation",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Sr-Director--Planning--Strategy---Operation_R174305"
+    },
     "Amazon:10512656": {
       "alerted": false,
       "first_seen": "2026-08-27T16:24:25.499859+00:00",
       "location": "Dallas, Texas, USA",
       "title": "Sr. Technical Account Manager (Strat), Strategic Industries",
       "url": "https://www.amazon.jobs/en/jobs/10512656/sr-technical-account-manager-strat-strategic-industries"
-    },
-    "Amazon:10516451": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.883487+00:00",
-      "location": "Tokyo, JPN",
-      "title": "\u30c6\u30af\u30cb\u30ab\u30eb\u30ab\u30b9\u30bf\u30de\u30fc\u30bd\u30ea\u30e5\u30fc\u30b7\u30e7\u30f3\u30de\u30cd\u30fc\u30b8\u30e3\u30fc / Technical Customer Solutions Manager",
-      "url": "https://www.amazon.jobs/en/jobs/10516451/technical-customer-solutions-manager"
     },
     "Amazon:10516466": {
       "alerted": false,
@@ -1785,13 +1813,6 @@
       "title": "Senior SA Manager, LATAM, Field-AGS-LATAM-Tech-CS",
       "url": "https://www.amazon.jobs/en/jobs/10516602/senior-sa-manager-latam-field-ags-latam-tech-cs"
     },
-    "Amazon:10516673": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.499122+00:00",
-      "location": "Bengaluru, Karnataka, IND",
-      "title": "Software Development Engineer III, Prime Video Infrastructure and platform team",
-      "url": "https://www.amazon.jobs/en/jobs/10516673/software-development-engineer-iii-prime-video-infrastructure-and-platform-team"
-    },
     "Amazon:10516674": {
       "alerted": false,
       "first_seen": "2026-08-27T16:24:25.499687+00:00",
@@ -1812,13 +1833,6 @@
       "location": "New York, New York, USA",
       "title": "Senior Delivery Consultant - Migrations, Cloud Platform and Migrations, AWS Professional Services",
       "url": "https://www.amazon.jobs/en/jobs/10516682/senior-delivery-consultant-migrations-cloud-platform-and-migrations-aws-professional-services"
-    },
-    "Amazon:10516768": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.499054+00:00",
-      "location": "New York, New York, USA",
-      "title": "Sr Business Intelligence Engineer, AWS GDSP 3PX",
-      "url": "https://www.amazon.jobs/en/jobs/10516768/sr-business-intelligence-engineer-aws-gdsp-3px"
     },
     "Amazon:10516796": {
       "alerted": false,
@@ -25697,6 +25711,13 @@
       "title": "Software Development Engineer",
       "url": "https://www.amazon.jobs/en/jobs/10631606/software-development-engineer"
     },
+    "Amazon:10631671": {
+      "alerted": true,
+      "first_seen": "2026-12-20T02:18:35.667762+00:00",
+      "location": "Seattle, Washington, USA",
+      "title": "Research Scientist I",
+      "url": "https://www.amazon.jobs/en/jobs/10631671/research-scientist-i"
+    },
     "Amazon:10631719": {
       "alerted": false,
       "first_seen": "2026-12-17T08:51:45.247326+00:00",
@@ -27454,13 +27475,6 @@
       "title": "Global Head of Renewals, Product & Engineering",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5237923008"
     },
-    "Anthropic:5238460008": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.886942+00:00",
-      "location": "San Francisco, CA | New York City, NY",
-      "title": "Data Operations Manager, Human Data",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5238460008"
-    },
     "Anthropic:5238637008": {
       "alerted": false,
       "first_seen": "2026-09-28T14:00:01.740382+00:00",
@@ -29204,13 +29218,6 @@
       "title": "Engineering Manager, Hardware Platform Security",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5405548008"
     },
-    "Anthropic:5406106008": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.887408+00:00",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "title": "Product Manager, Growth",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5406106008"
-    },
     "Anthropic:5406367008": {
       "alerted": false,
       "first_seen": "2026-09-01T21:56:17.165854+00:00",
@@ -29231,13 +29238,6 @@
       "location": "San Francisco, CA | New York City, NY",
       "title": "Applied AI Architect, Startups",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5406982008"
-    },
-    "Anthropic:5407184008": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.886429+00:00",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "title": "Corporate Counsel, M&A",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5407184008"
     },
     "Anthropic:5407337008": {
       "alerted": false,
@@ -45234,6 +45234,13 @@
       "title": "GCIB- Commercial Credit Underwriter I/Commercial Credit Officer I",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/New-York/GCIB--Commercial-Credit-Underwriter-I-Commercial-Credit-Officer-I_26035550"
     },
+    "Bank of America:26035554": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671988+00:00",
+      "location": "2 Locations",
+      "title": "Advisory Growth Specialist",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Washington/Advisory-Growth-Specialist_26035554"
+    },
     "Bank of America:26035556": {
       "alerted": false,
       "first_seen": "2026-11-10T02:54:33.426011+00:00",
@@ -54600,6 +54607,13 @@
       "title": "Financial Center Manager",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Independence/Financial-Center-Manager_26040700-1"
     },
+    "Bank of America:26040705": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672057+00:00",
+      "location": "8 Locations",
+      "title": "Ops Project Manager",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Tampa/Ops-Project-Manager_26040705-2"
+    },
     "Bank of America:26040708": {
       "alerted": false,
       "first_seen": "2026-11-04T21:50:45.617517+00:00",
@@ -56349,6 +56363,13 @@
       "location": "Charlotte",
       "title": "Senior Engineer-AI & Full Stack Engineering Lead",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Senior-Engineer-AI---Full-Stack-Engineering-Lead_26041519-1"
+    },
+    "Bank of America:26041525": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672194+00:00",
+      "location": "4 Locations",
+      "title": "Commercial Associate \u2013 Global Commercial Banking - Dealer Financial Services - (Dallas, Chicago, Houston, Charlotte)",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Dallas/Commercial-Associate---Global-Commercial-Banking---Dealer-Financial-Services----Dallas--Chicago--Houston--Charlotte-_26041525-2"
     },
     "Bank of America:26041529": {
       "alerted": false,
@@ -58205,6 +58226,13 @@
       "title": "Relationship Banker - Bordeaux Financial Center",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Nashville/Relationship-Banker---Bordeaux-Financial-Center_26043186-1"
     },
+    "Bank of America:26043209": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672131+00:00",
+      "location": "9 Locations",
+      "title": "Sr Ops Project Manager",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Sr-Ops-Project-Manager_26043209"
+    },
     "Bank of America:26043210": {
       "alerted": false,
       "first_seen": "2026-11-25T11:27:52.141388+00:00",
@@ -58485,6 +58513,13 @@
       "title": "Financial Solutions Advisor - 95 Wall Street Financial Center",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/New-York/Financial-Solutions-Advisor---95-Wall-Street-Financial-Center_26043873"
     },
+    "Bank of America:26043891": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672319+00:00",
+      "location": "3 Locations",
+      "title": "Complaint Servicing Specialist",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Newark/Complaint-Servicing-Specialist_26043891"
+    },
     "Bank of America:26043905": {
       "alerted": false,
       "first_seen": "2026-11-28T03:44:25.333403+00:00",
@@ -58730,6 +58765,13 @@
       "title": "Global Payments Solutions (GPS) Product Risk Execution (Merchant Services)",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Global-Payments-Solutions--GPS--Product-Risk-Execution--Merchant-Services-_26044255"
     },
+    "Bank of America:26044292": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673385+00:00",
+      "location": "Wilmington",
+      "title": "Financial Center Manager - Naamans Road Financial Center",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Wilmington/Financial-Center-Manager---Naamans-Road-Financial-Center_26044292-2"
+    },
     "Bank of America:26044296": {
       "alerted": false,
       "first_seen": "2026-12-03T02:59:54.054100+00:00",
@@ -58813,6 +58855,13 @@
       "location": "Florissant",
       "title": "Relationship Banker - St. Louis North Market",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Florissant/Relationship-Banker---St-Louis-North-Market_26044513"
+    },
+    "Bank of America:26044516": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673015+00:00",
+      "location": "Goleta",
+      "title": "Financial Center Assistant Manager - Goleta Financial Center",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Goleta/Financial-Center-Assistant-Manager---Goleta-Financial-Center_26044516"
     },
     "Bank of America:26044520": {
       "alerted": false,
@@ -59122,6 +59171,13 @@
       "title": "Relationship Banker",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Sonora/Relationship-Banker_26045157"
     },
+    "Bank of America:26045345": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673285+00:00",
+      "location": "Charlotte",
+      "title": "Markets Support Analyst",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Markets-Support-Analyst_26045345"
+    },
     "Bank of America:26045477": {
       "alerted": false,
       "first_seen": "2026-12-14T10:50:36.693177+00:00",
@@ -59142,6 +59198,13 @@
       "location": "Lake Oswego",
       "title": "Business Solutions Advisor - Lake Grove Financial Center",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Lake-Oswego/Business-Solutions-Advisor---Lake-Grove-Financial-Center_26045527"
+    },
+    "Bank of America:26045538": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673183+00:00",
+      "location": "4 Locations",
+      "title": "Business Support Manager II",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Business-Support-Manager-II_26045538-2"
     },
     "Bank of America:26045546": {
       "alerted": false,
@@ -59283,6 +59346,20 @@
       "title": "Financial Solutions Advisor - Windsor Plaza Financial Center",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Princeton-Junction/Financial-Solutions-Advisor---Windsor-Plaza-Financial-Center_26045764"
     },
+    "Bank of America:26045774": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673554+00:00",
+      "location": "5 Locations",
+      "title": "Sr Business Control Specialist - Control Governance",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Pennington/Sr-Business-Control-Specialist---Control-Governance_26045774"
+    },
+    "Bank of America:26045776": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673591+00:00",
+      "location": "5 Locations",
+      "title": "Sr Business Control Specialist - Control Governance",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Pennington/Sr-Business-Control-Specialist---Control-Governance_26045776"
+    },
     "Bank of America:26046021": {
       "alerted": false,
       "first_seen": "2026-12-17T15:26:56.270833+00:00",
@@ -59296,6 +59373,20 @@
       "location": "Miami",
       "title": "Relationship Banker - Country Walk Financial Center - English and Spanish Language Required",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Miami/Relationship-Banker---Country-Walk-Financial-Center---English-and-Spanish-Language-Required_26046108"
+    },
+    "Bank of America:26046138": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673114+00:00",
+      "location": "4 Locations",
+      "title": "Business Control Mgr",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Tampa/Business-Control-Mgr_26046138"
+    },
+    "Bank of America:26046169": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672774+00:00",
+      "location": "West Hollywood",
+      "title": "Financial Solutions Advisor  Registration Candidate - West Hollywood",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/West-Hollywood/Financial-Solutions-Advisor--Registration-Candidate---West-Hollywood_26046169"
     },
     "Bank of America:26046275": {
       "alerted": false,
@@ -59311,6 +59402,13 @@
       "title": "Credit Support Associate II - Global Wealth & Investment Management",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Saint-Louis/Credit-Support-Associate-II---Global-Wealth---Investment-Management_26046290-2"
     },
+    "Bank of America:26046447": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672443+00:00",
+      "location": "FRISCO",
+      "title": "Business Banking Relationship Manager",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/FRISCO/Business-Banking-Relationship-Manager_26046447"
+    },
     "Bank of America:26046473": {
       "alerted": false,
       "first_seen": "2026-12-17T15:26:56.270914+00:00",
@@ -59325,12 +59423,236 @@
       "title": "Business Banking Relationship Manager - Detroit Metro",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Auburn-Hills/Business-Banking-Relationship-Manager---Detroit-Metro_26046477"
     },
+    "Bank of America:26046483": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672600+00:00",
+      "location": "Barstow",
+      "title": "Financial Center Manager - Barstow Financial Center",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Barstow/Financial-Center-Manager---Barstow-Financial-Center_26046483"
+    },
+    "Bank of America:26046533": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672894+00:00",
+      "location": "11 Locations",
+      "title": "Credit Support Associate  - Commercial Credit",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Chicago/Credit-Support-Associate----Commercial-Credit_26046533"
+    },
+    "Bank of America:26046538": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672934+00:00",
+      "location": "11 Locations",
+      "title": "Commercial Credit Analyst - Global Commercial Banking",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Chicago/Commercial-Credit-Analyst---Global-Commercial-Banking_26046538"
+    },
+    "Bank of America:26046543": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672856+00:00",
+      "location": "11 Locations",
+      "title": "Commercial Credit Underwriter - Global Commercial Banking Credit",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Chicago/Commercial-Credit-Underwriter---Global-Commercial-Banking-Credit_26046543"
+    },
+    "Bank of America:26046548": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672972+00:00",
+      "location": "11 Locations",
+      "title": "Credit Officer - Global Commercial Banking Credit",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Chicago/Credit-Officer---Global-Commercial-Banking-Credit_26046548"
+    },
+    "Bank of America:26046549": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673715+00:00",
+      "location": "6 Locations",
+      "title": "Commercial Credit Underwriter - Business Banking Commercial Credit",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/San-Francisco/Commercial-Credit-Underwriter---Business-Banking-Commercial-Credit_26046549"
+    },
+    "Bank of America:26046552": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673631+00:00",
+      "location": "7 Locations",
+      "title": "Commercial Credit Officer - Business Banking Credit",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/San-Francisco/Commercial-Credit-Officer---Business-Banking-Credit_26046552-2"
+    },
+    "Bank of America:26046555": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673672+00:00",
+      "location": "7 Locations",
+      "title": "Credit Support Associate - Business Banking Credit",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/San-Francisco/Credit-Support-Associate---Business-Banking-Credit_26046555"
+    },
+    "Bank of America:26046562": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673755+00:00",
+      "location": "7 Locations",
+      "title": "Commercial Credit Analyst - Business Banking Credit",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/San-Francisco/Commercial-Credit-Analyst---Business-Banking-Credit_26046562-2"
+    },
+    "Bank of America:26046592": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673440+00:00",
+      "location": "5 Locations",
+      "title": "Treasury Sales Associate  I - Global Payment Solutions - Healthcare, Higher Education and Not for Profit",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Treasury-Sales-Associate--I---Global-Payment-Solutions---Healthcare--Higher-Education-and-Not-for-Profit_26046592"
+    },
     "Bank of America:26046620": {
       "alerted": false,
       "first_seen": "2026-12-17T23:14:37.908290+00:00",
       "location": "Bloomfield Hills",
       "title": "Financial Solutions Advisor Registration Candidate - Woodward/Oak, MI",
       "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Bloomfield-Hills/Financial-Solutions-Advisor-Registration-Candidate---Woodward-Oak--MI_26046620-1"
+    },
+    "Bank of America:26046656": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672729+00:00",
+      "location": "Nashville",
+      "title": "Relationship Banker - Belle Meade Financial Center",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Nashville/Relationship-Banker---Belle-Meade-Financial-Center_26046656"
+    },
+    "Bank of America:26046668": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672098+00:00",
+      "location": "Fort Worth",
+      "title": "GCB (Middle Market) Market Executive (Fort Worth, TX)",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Fort-Worth/GCB--Middle-Market--Market-Executive--Fort-Worth--TX-_26046668"
+    },
+    "Bank of America:26046688": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673083+00:00",
+      "location": "Atlanta",
+      "title": "Credit Solutions Advisor - Sandy Springs",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Atlanta/Credit-Solutions-Advisor---Sandy-Springs_26046688"
+    },
+    "Bank of America:26046692": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672477+00:00",
+      "location": "Salem",
+      "title": "Credit Solutions Advisor - Salem",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Salem/Credit-Solutions-Advisor---Salem_26046692"
+    },
+    "Bank of America:26046694": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673253+00:00",
+      "location": "Greenbrae",
+      "title": "Credit Solutions Advisor - Greenbrae",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Greenbrae/Credit-Solutions-Advisor---Greenbrae_26046694-2"
+    },
+    "Bank of America:26046701": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673512+00:00",
+      "location": "Bellingham",
+      "title": "Credit Solutions Advisor - Cordata",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Bellingham/Credit-Solutions-Advisor---Cordata_26046701-1"
+    },
+    "Bank of America:26046705": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673477+00:00",
+      "location": "3 Locations",
+      "title": "Credit Solutions Advisor - Pierce County",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Bonney-Lake/Credit-Solutions-Advisor---Pierce-County_26046705"
+    },
+    "Bank of America:26046709": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673320+00:00",
+      "location": "2 Locations",
+      "title": "Credit Solutions Advisor - Charlotte Area",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Credit-Solutions-Advisor---Charlotte-Area_26046709"
+    },
+    "Bank of America:26046718": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671955+00:00",
+      "location": "Chicago",
+      "title": "Credit Officer, Global Wealth & Investment Management",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Chicago/Credit-Officer--Global-Wealth---Investment-Management_26046718"
+    },
+    "Bank of America:26046727": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673151+00:00",
+      "location": "2 Locations",
+      "title": "Credit Solutions Advisor - San Diego County",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/San-Marcos/Credit-Solutions-Advisor---San-Diego-County_26046727"
+    },
+    "Bank of America:26046732": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672559+00:00",
+      "location": "Lake Arrowhead",
+      "title": "Relationship Banker - Lake Arrowhead Financial Center",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Lake-Arrowhead/Relationship-Banker---Lake-Arrowhead-Financial-Center_26046732"
+    },
+    "Bank of America:26046739": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673217+00:00",
+      "location": "2 Locations",
+      "title": "Wealth Management Specialist",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Austin/Wealth-Management-Specialist_26046739-2"
+    },
+    "Bank of America:26046750": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.673045+00:00",
+      "location": "Gardendale",
+      "title": "Relationship Banker",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Gardendale/Relationship-Banker_26046750-2"
+    },
+    "Bank of America:26046754": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672813+00:00",
+      "location": "Williamsville",
+      "title": "Registered Wealth Management Client Associate",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Williamsville/Registered-Wealth-Management-Client-Associate_26046754"
+    },
+    "Bank of America:26046786": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672689+00:00",
+      "location": "8 Locations",
+      "title": "Relationship Banker - Charlotte Central Market, Charlotte, NC Area",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Charlotte/Relationship-Banker---Charlotte-Central-Market--Charlotte--NC-Area_26046786-1"
+    },
+    "Bank of America:26046787": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672645+00:00",
+      "location": "Tucson",
+      "title": "Merrill Advisor Development Program - Financial Advisor: Tucson Market",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Tucson/Merrill-Advisor-Development-Program---Financial-Advisor--Tucson-Market_26046787"
+    },
+    "Bank of America:26046792": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672519+00:00",
+      "location": "6 Locations",
+      "title": "Relationship Banker- San Bernardino -Victorville Market",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/San-Bernardino/Relationship-Banker--San-Bernardino--Victorville-Market_26046792"
+    },
+    "Bank of America:26046798": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672407+00:00",
+      "location": "Sacramento",
+      "title": "Relationship Banker",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Sacramento/Relationship-Banker_26046798-2"
+    },
+    "Bank of America:26046799": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672377+00:00",
+      "location": "4 Locations",
+      "title": "Relationship Banker-Stockton Area",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Stockton/Relationship-Banker-Stockton-Area_26046799-2"
+    },
+    "Bank of America:26046800": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672285+00:00",
+      "location": "Auburn Hills",
+      "title": "Sr. Relationship Manager, Global Commercial Banking - Healthcare, Education, Not-for-Profit (Auburn Hills, Michigan)",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Auburn-Hills/Sr-Relationship-Manager--Global-Commercial-Banking---Healthcare--Education--Not-for-Profit--Auburn-Hills--Michigan-_26046800-2"
+    },
+    "Bank of America:26046801": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672228+00:00",
+      "location": "Beverly Hills",
+      "title": "Market Financial Center Manager",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/Beverly-Hills/Market-Financial-Center-Manager_26046801"
+    },
+    "Bank of America:26046803": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.672025+00:00",
+      "location": "San Antonio",
+      "title": "Business Banking Relationship Manager",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/San-Antonio/Business-Banking-Relationship-Manager_26046803"
     },
     "BlackRock:R241791": {
       "alerted": false,
@@ -60241,13 +60563,6 @@
       "location": "BU3-Budapest-GTC White House, Vaci ut 47, District XIII, Budapest",
       "title": "Product Strategy Analyst",
       "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/BU3-Budapest-GTC-White-House-Vaci-ut-47-District-XIII-Budapest/Product-Strategy-Analyst_R266159"
-    },
-    "BlackRock:R266164": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889096+00:00",
-      "location": "Gurugram, India",
-      "title": "Associate, Investment Performance Reporting, Tech & Ops",
-      "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Associate--Investment-Performance-Reporting--Tech---Ops_R266164"
     },
     "BlackRock:R266171": {
       "alerted": false,
@@ -79212,6 +79527,13 @@
       "title": "Investment Associate - Private Banking - Asia South (Assistant Vice President)",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Investment-Associate---Private-Banking---Asia-South--Assistant-Vice-President-_261013432"
     },
+    "Citi:261013496": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670461+00:00",
+      "location": "Pune Maharashtra India",
+      "title": "Application Support Intermediate Analyst",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Support-Intermediate-Analyst_261013496"
+    },
     "Citi:261013522": {
       "alerted": false,
       "first_seen": "2026-12-07T16:05:24.106422+00:00",
@@ -79394,6 +79716,13 @@
       "title": "Business Analytics Sr Analyst, Assistant Vice President",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Wilmington-Delaware-United-States/Business-Analytics-Sr-Analyst--Assistant-Vice-President_261014014"
     },
+    "Citi:261014066": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671112+00:00",
+      "location": "Mississauga Ontario Canada",
+      "title": "Global Procure to Pay Systems Operations Lead -Senior Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Global-Procure-to-Pay-Systems-Operations-Lead--Senior-Vice-President_261014066"
+    },
     "Citi:261014090": {
       "alerted": false,
       "first_seen": "2026-12-05T03:06:39.746686+00:00",
@@ -79575,6 +79904,13 @@
       "location": "NC-CHARLOTTE (BALLANTYNE)",
       "title": "Non-Trading Market Risk Lead Analyst / VP",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/NC-CHARLOTTE-BALLANTYNE/Non-Trading-Market-Risk-Lead-Analyst---VP_261014441"
+    },
+    "Citi:261014459": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670969+00:00",
+      "location": "New York New York United States",
+      "title": "VP Affiliate Marketing",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/VP-Affiliate-Marketing_261014459"
     },
     "Citi:261014471": {
       "alerted": false,
@@ -79814,6 +80150,13 @@
       "title": "Vice President - Program management",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Vice-President---Program-management_261015074"
     },
+    "Citi:261015113": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671533+00:00",
+      "location": "New York New York United States",
+      "title": "Videographer and Editor - C12",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Videographer-and-Editor---C12_261015113"
+    },
     "Citi:261015156": {
       "alerted": false,
       "first_seen": "2026-12-09T01:56:55.295470+00:00",
@@ -79848,6 +80191,76 @@
       "location": "Pune Maharashtra India",
       "title": "Application Developer Senior Lead - Senior Vice President",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Developer-Senior-Lead---Senior-Vice-President_261015338-1"
+    },
+    "Citi:261015348": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670848+00:00",
+      "location": "New York New York United States",
+      "title": "Equity Research Senior Associate, Beverages and HPC, Assistant Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Equity-Research-Senior-Associate--Beverages-and-HPC--Assistant-Vice-President_261015348"
+    },
+    "Citi:261015353": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671722+00:00",
+      "location": "New York New York United States",
+      "title": "Multimedia Creative Director",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Multimedia-Creative-Director_261015353"
+    },
+    "Citi:261015364": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670893+00:00",
+      "location": "New York New York United States",
+      "title": "Equity Research Senior Associate, Leisure and Gaming, Assistant Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Equity-Research-Senior-Associate--Leisure-and-Gaming--Assistant-Vice-President_261015364-1"
+    },
+    "Citi:261015372": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670803+00:00",
+      "location": "New York New York United States",
+      "title": "Equity Research Senior Associate, Restaurants , Assistant Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Equity-Research-Senior-Associate--Restaurants---Assistant-Vice-President_261015372"
+    },
+    "Citi:261015375": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671019+00:00",
+      "location": "New York New York United States",
+      "title": "Equity Research Senior Associate, Retail, Broadlines & Hardlines,  Assistant Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Equity-Research-Senior-Associate--Retail--Broadlines---Hardlines---Assistant-Vice-President_261015375"
+    },
+    "Citi:261015385": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670938+00:00",
+      "location": "New York New York United States",
+      "title": "Equity Research Analyst, Retail, Broadlines & Hardlines, Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Equity-Research-Analyst--Retail--Broadlines---Hardlines--Vice-President_261015385"
+    },
+    "Citi:261015393": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670759+00:00",
+      "location": "New York New York United States",
+      "title": "Equity Research Senior Associate, Strategy / ETF, Assistant Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Equity-Research-Senior-Associate--Strategy---ETF--Assistant-Vice-President_261015393"
+    },
+    "Citi:261015398": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670714+00:00",
+      "location": "New York New York United States",
+      "title": "Equity Research Analyst, Media, Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Equity-Research-Analyst--Media--Vice-President_261015398"
+    },
+    "Citi:261015400": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670676+00:00",
+      "location": "New York New York United States",
+      "title": "Equity Research Analyst, Telecommunications / Data Centers, Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Equity-Research-Analyst--Telecommunications---Data-Centers--Vice-President_261015400"
+    },
+    "Citi:261015406": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670587+00:00",
+      "location": "New York New York United States",
+      "title": "Equity Research Senior Associate, Internet, Assistant Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Equity-Research-Senior-Associate--Internet--Assistant-Vice-President_261015406"
     },
     "Citi:261015447": {
       "alerted": false,
@@ -79884,6 +80297,13 @@
       "title": "Banamex Cajero (a) Bancario Misantla, Ver",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Misantla-Veracruz-Mexico/Banamex-Cajero--a--Bancario-Misantla--Ver_261015549"
     },
+    "Citi:261015565": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671758+00:00",
+      "location": "Ciudad De Mexico Distrito Federal Mexico",
+      "title": "Banamex - Ops Support Specialist",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamaex---Ops-Support-Specialist_261015565"
+    },
     "Citi:261015567": {
       "alerted": false,
       "first_seen": "2026-12-09T01:56:55.294800+00:00",
@@ -79911,6 +80331,27 @@
       "location": "Belfast  United Kingdom",
       "title": "Program Manager",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Program-Manager_261015754"
+    },
+    "Citi:261015810": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671648+00:00",
+      "location": "2 Locations",
+      "title": "Motion Graphics Designer",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Motion-Graphics-Designer_261015810"
+    },
+    "Citi:261015961": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671847+00:00",
+      "location": "Heredia  Costa Rica",
+      "title": "Product Controls Lead Analyst - C13 - HEREDIA",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Heredia--Costa-Rica/Product-Controls-Lead-Analyst---C13---HEREDIA_261015961"
+    },
+    "Citi:261015987": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671195+00:00",
+      "location": "Ciudad De Mexico Distrito Federal Mexico",
+      "title": "Banamex: Analista de Reclamaciones Monetarias.",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamex--Analista-de-Reclamaciones-Monetarias_261015987"
     },
     "Citi:261015995": {
       "alerted": false,
@@ -79940,12 +80381,40 @@
       "title": "Developer Experience and DevOps Lead - Vice President",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Developer-Experience-and-DevOps-Lead---Vice-President_261016159"
     },
+    "Citi:261016162": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670629+00:00",
+      "location": "Staten Island New York United States",
+      "title": "Part-Time Universal Banker (20 Hours) - Stapleton Branch",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Staten-Island-New-York-United-States/Part-Time-Universal-Banker--20-Hours----Stapleton-Branch_261016162"
+    },
     "Citi:261016175": {
       "alerted": false,
       "first_seen": "2026-12-16T14:51:21.400125+00:00",
       "location": "New York New York United States",
       "title": "Securities and Derivatives Lead Analyst",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Securities-and-Derivatives-Lead-Analyst_261016175"
+    },
+    "Citi:261016271": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671154+00:00",
+      "location": "Tampa Florida United States",
+      "title": "Global Procure to Pay Systems Operations Lead -Senior Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Global-Procure-to-Pay-Systems-Operations-Lead--Senior-Vice-President_261016271"
+    },
+    "Citi:261016288": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671572+00:00",
+      "location": "New York New York United States",
+      "title": "Personal Banker SAFE Act - Lexington/59th Branch",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Personal-Banker-SAFE-Act---Lexington-59th-Branch_261016288"
+    },
+    "Citi:261016289": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671500+00:00",
+      "location": "New York New York United States",
+      "title": "Universal Banker - Lexington/59th Branch",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Universal-Banker---Lexington-59th-Branch_261016289"
     },
     "Citi:261016408": {
       "alerted": false,
@@ -79960,6 +80429,34 @@
       "location": "Paris  France",
       "title": "Fixed Income eTrading Rates Distribution Java Developer",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Paris--France/Fixed-Income-eTrading-Rates-Distribution-Java-Developer_261016498"
+    },
+    "Citi:261016515": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671326+00:00",
+      "location": "Ciudad De Mexico Distrito Federal Mexico",
+      "title": "Banamex: Supervisor de Marketing para Captaci\u00f3n.",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamex--Supervisor-de-Marketing-para-Captacin_261016515"
+    },
+    "Citi:261016562": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671282+00:00",
+      "location": "Tampa Florida United States",
+      "title": "Reporting /Analytics Lead \u2014 Payments & Controls- Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Operational-Risk-Data-Analyst---Payments---Controls-Vice-President_261016562"
+    },
+    "Citi:261016569": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671234+00:00",
+      "location": "Tampa Florida United States",
+      "title": "Operational Risk Business Analyst- Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Tampa-Florida-United-States/Payments-Risk-Reporting---Analytics-Analyst-Vice-President_261016569"
+    },
+    "Citi:261016621": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671064+00:00",
+      "location": "Ciudad De Mexico Distrito Federal Mexico",
+      "title": "Applications Support Senior Analyst Assistant Vice President",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Applications-Support-Senior-Analyst-Assistant-Vice-President_261016621"
     },
     "Citi:261016743": {
       "alerted": false,
@@ -79989,6 +80486,13 @@
       "title": "Tax Analyst",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dublin--Ireland/Tax-Analyst_261016866"
     },
+    "Citi:261016874": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671463+00:00",
+      "location": "New Castle Delaware United States",
+      "title": "VP Cards Client Executive (Cards CE)",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-Castle-Delaware-United-States/VP-Cards-Client-Executive--Cards-CE-_261016874-1"
+    },
     "Citi:261016916": {
       "alerted": false,
       "first_seen": "2026-12-17T15:26:56.273899+00:00",
@@ -80003,12 +80507,33 @@
       "title": "Human Resources - Full-Time Analyst, United Kingdom - Belfast, 2027 (2026 Summer Intern Converts Only)",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Human-Resources---Full-Time-Analyst--United-Kingdom---Belfast--2027--2026-Summer-Intern-Converts-Only-_261016957"
     },
+    "Citi:261016996": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671807+00:00",
+      "location": "Chicago Illinois United States",
+      "title": "Part Time Teller (20 Hours) - Franklin and Adams Branch - Downtown Chicago",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chicago-Illinois-United-States/Part-Time-Teller--20-Hours----Franklin-and-Adams-Branch---Downtown-Chicago_261016996"
+    },
     "Citi:261017118": {
       "alerted": false,
       "first_seen": "2026-12-17T15:26:56.273707+00:00",
       "location": "Belfast  United Kingdom",
       "title": "Business Associate - C12 - BELFAST",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Business-Associate---C12---BELFAST_261017118-1"
+    },
+    "Citi:261017186": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671615+00:00",
+      "location": "New York New York United States",
+      "title": "Universal Banker Part-Time (20 Hours) - Madison/79th Branch",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Universal-Banker-Part-Time--20-Hours----Madison-79th-Branch_261017186"
+    },
+    "Citi:261017200": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671427+00:00",
+      "location": "Norwalk Connecticut United States",
+      "title": "Part-Time Universal Banker (20 Hours) - Norwalk Branch",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Norwalk-Connecticut-United-States/Part-Time-Universal-Banker--20-Hours----Norwalk-Branch_261017200"
     },
     "Citi:261017492": {
       "alerted": false,
@@ -80024,12 +80549,33 @@
       "title": "Python Counterparty Credit Risk Developer",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Python-Counterparty-Credit-Risk-Developer_261017658"
     },
+    "Citi:261017682": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670503+00:00",
+      "location": "New York New York United States",
+      "title": "Liquidity and Investment Solution - Product Management - SVP",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Liquidity-and-Investment-Solution---Product-Management---SVP_261017682"
+    },
     "Citi:261017698": {
       "alerted": false,
       "first_seen": "2026-12-17T15:26:56.273866+00:00",
       "location": "Lagos De Moreno Jalisco Mexico",
       "title": "Banamex Banquero Integral Distrito Altos de Jalisco: Atotonilco, Tepatitl\u00e1n & Lagos de Moreno",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Lagos-De-Moreno-Jalisco-Mexico/Banamex-Banquero-Integral-Distrito-Altos-de-Jalisco--Atotonilco--Tepatitln---Lagos-de-Moreno_261017698"
+    },
+    "Citi:261018004": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671689+00:00",
+      "location": "Ciudad De Mexico Distrito Federal Mexico",
+      "title": "Banamex - Asociado Banca de Inversi\u00f3n CIB",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamex---Asociado-Banca-de-Inversin-CIB_261018004"
+    },
+    "Citi:261018053": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670422+00:00",
+      "location": "Ciudad De Mexico Distrito Federal Mexico",
+      "title": "Banamex Distrito Vallejo Ejecutivo de Cuenta Pyme Sr",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banamex-Distrito-Vallejo-Ejecutivo-de-Cuenta-Pyme-Sr_261018053"
     },
     "Citi:26931770": {
       "alerted": false,
@@ -80577,13 +81123,6 @@
       "title": "Business Model Validation and Implementation- Assistant Vice President",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Business-Model-Validation-and-Implementation--Assistant-Vice-President_26958675-1"
     },
-    "Citi:26958732": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888700+00:00",
-      "location": "2 Locations",
-      "title": "Java Fullstack developer",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Java-Fullstack-developer_26958732-1"
-    },
     "Citi:26958748": {
       "alerted": false,
       "first_seen": "2026-09-08T15:16:21.115087+00:00",
@@ -80821,13 +81360,6 @@
       "location": "San Francisco California United States",
       "title": "Registered Client Service Manager, Senior Vice President - San Francisco",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/San-Francisco-California-United-States/Senior-Client-Service-Manager--SVP_26962258"
-    },
-    "Citi:26962415": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888635+00:00",
-      "location": "2 Locations",
-      "title": "Applications Support Intermediate Analyst",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Apps-Support-Intmd-Analyst---C11---PUNE_26962415"
     },
     "Citi:26962486": {
       "alerted": false,
@@ -81815,6 +82347,13 @@
       "location": "Miami Florida United States",
       "title": "Personal Banker SAFE Act, Bilingual English/Spanish Speaking Preferred, Doral Area",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Miami-Florida-United-States/Personal-Banker-SAFE-Act--Bilingual-English-Spanish-Speaking-Preferred--Doral-Market_26972421"
+    },
+    "Citi:26972544": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671385+00:00",
+      "location": "2 Locations",
+      "title": "Test Data Mgmt / Sr App Development Engineer - VP",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/14000-CITI-CARDS-WAY-BUILDING-C-JACKSONVILLE/Test-Data-Mgmt---Sr-App-Development-Engineer---VP_26972544"
     },
     "Citi:26972661": {
       "alerted": false,
@@ -83629,20 +84168,6 @@
       "title": "Banamex Asesor Previsional Afore Torre\u00f3n",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Torreon-Coahuila-Mexico/Banamex-Asesor-Previsional-Afore-Torren_26984663"
     },
-    "Citi:26984696": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888791+00:00",
-      "location": "Mumbai Maharashtra India",
-      "title": "Digital Acquisition Lead Analyst",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Digital-Acquisition-Lead-Analyst_26984696"
-    },
-    "Citi:26984754": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888672+00:00",
-      "location": "Singapore  Singapore",
-      "title": "Senior Penetration Tester (Cyber Security) Vice President",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Senior-Penetration-Tester--Cyber-Security--Vice-President_26984754"
-    },
     "Citi:26984782": {
       "alerted": false,
       "first_seen": "2026-09-01T16:30:41.856390+00:00",
@@ -84840,20 +85365,6 @@
       "title": "GenAI Developer",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Gurugram-Haryana-India/GenAI-Developer_26987785"
     },
-    "Citi:26987786": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888731+00:00",
-      "location": "2 Locations",
-      "title": "Generative AI and Machine Learning Developer",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Gurugram-Haryana-India/Generative-AI-and-Machine-Learning-Developer_26987786"
-    },
-    "Citi:26987787": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888761+00:00",
-      "location": "2 Locations",
-      "title": "Generative AI and Machine Learning Developer",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Gurugram-Haryana-India/Generative-AI-and-Machine-Learning-Developer_26987787"
-    },
     "Citi:26987791": {
       "alerted": false,
       "first_seen": "2026-09-08T11:32:00.996934+00:00",
@@ -85512,6 +86023,13 @@
       "title": "Wealth Relationship Manager | Laurel Lakes",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Laurel-Maryland-United-States/Wealth-Relationship-Manager---Laurel-Lakes_26988734"
     },
+    "Citi:26988739": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670543+00:00",
+      "location": "3 Locations",
+      "title": "Regulatory Risk Officer - C13 - JACKSONVILLE",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jacksonville-Florida-United-States/Regulatory-Risk-Officer---C13---JACKSONVILLE_26988739"
+    },
     "Citi:26988745": {
       "alerted": false,
       "first_seen": "2026-10-09T06:20:55.341737+00:00",
@@ -85995,26 +86513,12 @@
       "title": "Customer Svc Intmd Analyst",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Kuala-Lumpur-Selangor-Malaysia/Customer-Svc-Intmd-Analyst_26989094"
     },
-    "Citi:26989096": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888862+00:00",
-      "location": "Singapore  Singapore",
-      "title": "Futures Applications Support Senior Analyst, Assistant Vice President",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Futures-Applications-Support-Senior-Analyst--Assistant-Vice-President_26989096"
-    },
     "Citi:26989105": {
       "alerted": false,
       "first_seen": "2026-08-28T01:01:23.793001+00:00",
       "location": "New York New York United States",
       "title": "Strategy Senior Analyst - AVP",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Strategy-Senior-Analyst---AVP_26989105"
-    },
-    "Citi:26989112": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888604+00:00",
-      "location": "Mumbai Maharashtra India",
-      "title": "Operations Full Time Analyst",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Operations-Full-Time-Analyst_26989112"
     },
     "Citi:26989116": {
       "alerted": false,
@@ -86057,13 +86561,6 @@
       "location": "Pune Maharashtra India",
       "title": "Mainframe Developer",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Mainframe-Developer_26989137"
-    },
-    "Citi:26989148": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888895+00:00",
-      "location": "Taguig  Philippines",
-      "title": "Reference Data Services Analyst - C09 - TAGUIG",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Reference-Data-Services-Analyst---C09---TAGUIG_26989148"
     },
     "Citi:26989153": {
       "alerted": false,
@@ -86190,13 +86687,6 @@
       "location": "2 Locations",
       "title": "Project Manager, VP (Hybrid)",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Project-Manager--VP--Hybrid-_26989244"
-    },
-    "Citi:26989246": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888929+00:00",
-      "location": "Taguig  Philippines",
-      "title": "Reference Data Services Analyst 2 - C10 - TAGUIG",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Reference-Data-Services-Analyst-2---C10---TAGUIG_26989246"
     },
     "Citi:26989255": {
       "alerted": false,
@@ -87129,13 +87619,6 @@
       "title": "Ekspert / Ekspertka ds. Rachunkowo\u015bci Funduszy",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Warsaw--Poland/Ekspert---Ekspertka-ds-Rachunkowoci-Funduszy_26989959-1"
     },
-    "Citi:26989962": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888960+00:00",
-      "location": "Taguig  Philippines",
-      "title": "Reference Data Services Analyst 2 - C10 - TAGUIG",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Taguig--Philippines/Reference-Data-Services-Analyst-2---C10---TAGUIG_26989962"
-    },
     "Citi:26989963": {
       "alerted": false,
       "first_seen": "2026-09-02T11:19:11.946933+00:00",
@@ -87549,20 +88032,6 @@
       "title": "Senior Vice President, Network Benefits & Loyalty Lead (Hybrid)",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Senior-Vice-President--Network-Benefits---Loyalty-Lead--Hybrid-_26990259-1"
     },
-    "Citi:26990260": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889060+00:00",
-      "location": "Shenzhen Shanghai China",
-      "title": "AVP, Commercial Associate, Industrials Segment, Commercial Bank",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Shenzhen-Shanghai-China/AVP--Commercial-Associate--Industrials-Segment--Commercial-Bank_26990260"
-    },
-    "Citi:26990262": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889023+00:00",
-      "location": "Shanghai Shanghai China",
-      "title": "Officer, Commercial Analyst, Industrials Segment, Commercial Bank",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Shanghai-Shanghai-China/Officer--Commercial-Analyst--Industrials-Segment--Commercial-Bank_26990262"
-    },
     "Citi:26990264": {
       "alerted": false,
       "first_seen": "2026-08-28T12:40:06.893184+00:00",
@@ -87604,13 +88073,6 @@
       "location": "Ciudad De Mexico Distrito Federal Mexico",
       "title": "CITI Banking & Services Financial Control Sr Analyst- C12",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Banking---Services-Financial-Control-Sr-Analyst--C12_26990280"
-    },
-    "Citi:26990282": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888824+00:00",
-      "location": "Hong Kong  Hong Kong",
-      "title": "Associate, TMT, Investment Banking, Hong Kong",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Hong-Kong--Hong-Kong/Associate--TMT--Investment-Banking--Hong-Kong_26990282"
     },
     "Citi:26990284": {
       "alerted": false,
@@ -88108,13 +88570,6 @@
       "location": "Santa Monica California United States",
       "title": "Part-Time Universal Banker (20 Hours), Santa Monica Downtown Branch",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Santa-Monica-California-United-States/Part-Time-Universal-Banker--20-Hours---Santa-Monica-Downtown-Branch_26990593"
-    },
-    "Citi:26990599": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888986+00:00",
-      "location": "2 Locations",
-      "title": "BANAMEX CAJERO LOS MOCHIS",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Los-Mochis-Sinaloa-Mexico/BANAMEX-CAJERO-LOS-MOCHIS_26990599"
     },
     "Citi:26990601": {
       "alerted": false,
@@ -107296,13 +107751,6 @@
       "title": "E Trading Quality Assurance Lead - Assistant Vice President",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/E-Trading-Quality-Assurance-Lead---Assistant-Vice-President_26999997"
     },
-    "Coinbase:6784618": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885494+00:00",
-      "location": "Remote - USA",
-      "title": "Staff Software Engineer, EAA CX",
-      "url": "https://www.coinbase.com/careers/positions/6784618?gh_jid=6784618"
-    },
     "Coinbase:6873377": {
       "alerted": false,
       "first_seen": "2026-09-10T14:36:28.092629+00:00",
@@ -108289,20 +108737,6 @@
       "location": "Manila, Philippines",
       "title": "Customer Support Specialist II",
       "url": "https://www.coinbase.com/careers/positions/8160097?gh_jid=8160097"
-    },
-    "Coinbase:8160557": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885042+00:00",
-      "location": "Remote - USA",
-      "title": "Staff Software Engineer, Compute Platform (Routing)",
-      "url": "https://www.coinbase.com/careers/positions/8160557?gh_jid=8160557"
-    },
-    "Coinbase:8160771": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.884641+00:00",
-      "location": "Remote - USA",
-      "title": "Communications Generalist",
-      "url": "https://www.coinbase.com/careers/positions/8160771?gh_jid=8160771"
     },
     "Coinbase:8162237": {
       "alerted": false,
@@ -114856,13 +115290,6 @@
       "title": "Staff Software Engineer, Technical Lead, Lakebase Manager (LBM)",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8639477002"
     },
-    "Databricks:8641168002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.493261+00:00",
-      "location": "United States",
-      "title": "Geo Core Account Executive - Digital Natives",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8641168002"
-    },
     "Databricks:8641892002": {
       "alerted": false,
       "first_seen": "2026-10-20T20:16:53.712243+00:00",
@@ -115016,13 +115443,6 @@
       "location": "London, United Kingdom",
       "title": "Tech Lead Manager - Lakebase",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8651161002"
-    },
-    "Databricks:8652588002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.883402+00:00",
-      "location": "United States",
-      "title": "Named Core Account Executive",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8652588002"
     },
     "Databricks:8652590002": {
       "alerted": false,
@@ -115724,13 +116144,6 @@
       "title": "Strategic Hunter Account Executive",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8737167002"
     },
-    "Databricks:8738676002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.493666+00:00",
-      "location": "San Francisco, California",
-      "title": "Sales Leader, VC-Backed Startups",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8738676002"
-    },
     "Databricks:8739458002": {
       "alerted": false,
       "first_seen": "2026-12-10T20:46:11.517016+00:00",
@@ -115856,76 +116269,6 @@
       "location": "Sydney, Australia",
       "title": "Sr. Solutions Architect",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8753679002"
-    },
-    "Databricks:8755460002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498294+00:00",
-      "location": "San Francisco, California",
-      "title": "Solutions Architect - Strat Media ",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755460002"
-    },
-    "Databricks:8755461002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.496457+00:00",
-      "location": "West Coast - United States",
-      "title": "Solutions Architect - Strat Media ",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755461002"
-    },
-    "Databricks:8755462002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.497840+00:00",
-      "location": "Remote - California",
-      "title": "Solutions Architect - Strat Media ",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755462002"
-    },
-    "Databricks:8755463002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.497390+00:00",
-      "location": "Los Angeles, California",
-      "title": "Solutions Architect - Strat Media ",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755463002"
-    },
-    "Databricks:8755466002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.496907+00:00",
-      "location": "San Diego, California",
-      "title": "Solutions Architect - Strat Media ",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755466002"
-    },
-    "Databricks:8755470002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.495973+00:00",
-      "location": "Remote - Texas",
-      "title": "Solutions Architect - Global Telecommunications ",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755470002"
-    },
-    "Databricks:8755474002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.494585+00:00",
-      "location": "Northeast - United States",
-      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002"
-    },
-    "Databricks:8755476002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.495003+00:00",
-      "location": "Remote - New York",
-      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002"
-    },
-    "Databricks:8755482002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.495472+00:00",
-      "location": "Remote - Pennsylvania",
-      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002"
-    },
-    "Databricks:8755492002": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.494123+00:00",
-      "location": "New Jersey",
-      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755492002"
     },
     "Databricks:8755662002": {
       "alerted": false,
@@ -122451,6 +122794,13 @@
       "title": "Software Engineeer",
       "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8494527"
     },
+    "Flatiron Health:8498104": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.669902+00:00",
+      "location": "NY office",
+      "title": "Senior Red Team Security Engineer",
+      "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8498104"
+    },
     "Flatiron Health:8498124": {
       "alerted": false,
       "first_seen": "2026-12-17T19:53:08.101967+00:00",
@@ -122507,12 +122857,33 @@
       "title": "Staff Applied AI Data Science Manager",
       "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8499588"
     },
+    "Flatiron Health:8500689": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.669048+00:00",
+      "location": "NY office ",
+      "title": "Director, Research Sciences - Commercial Insights and Analytics",
+      "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8500689"
+    },
     "Flatiron Health:8501899": {
       "alerted": false,
       "first_seen": "2026-12-18T23:10:04.585362+00:00",
       "location": "San Francisco, California",
       "title": "Detection and Response Engineer",
       "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8501899"
+    },
+    "Flatiron Health:8504749": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670310+00:00",
+      "location": "San Francisco, California",
+      "title": "Senior Red Team Security Engineer",
+      "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8504749"
+    },
+    "Flatiron Health:8504750": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.669491+00:00",
+      "location": "Seattle, Washington",
+      "title": "Senior Red Team Security Engineer",
+      "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8504750"
     },
     "JPMorgan Chase:210503426": {
       "alerted": false,
@@ -128093,13 +128464,6 @@
       "title": "Fund Servicing Analyst - Global Fund Services Operations Bank Loans",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210768129"
     },
-    "JPMorgan Chase:210768137": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.165817+00:00",
-      "location": "Plano, TX, United States",
-      "title": "Lead Software Engineer - Full Stack /AI/ML",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210768137"
-    },
     "JPMorgan Chase:210768214": {
       "alerted": false,
       "first_seen": "2026-12-10T05:05:55.279630+00:00",
@@ -129142,13 +129506,6 @@
       "location": "Plano, TX, United States",
       "title": "Tech Risk and Controls Lead - Citizen Development Governance User Experience & Support",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210772631"
-    },
-    "JPMorgan Chase:210772637": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.165875+00:00",
-      "location": "Plano, TX, United States",
-      "title": "Tech Risk and Controls Lead \u2013 Citizen Development Governance Project Management and Release Coordination",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210772637"
     },
     "JPMorgan Chase:210772661": {
       "alerted": false,
@@ -131355,13 +131712,6 @@
       "title": "AI Algorithms Research Scientist-Vice President",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210777776"
     },
-    "JPMorgan Chase:210777777": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.165914+00:00",
-      "location": "Jersey City, NJ, United States",
-      "title": "Lead Software Engineer - ML and Agentic Treasury",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210777777"
-    },
     "JPMorgan Chase:210777778": {
       "alerted": false,
       "first_seen": "2026-09-10T17:50:34.992914+00:00",
@@ -132545,13 +132895,6 @@
       "title": "2027 Commercial & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship (July-Dec) - Istanbul",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210780211"
     },
-    "JPMorgan Chase:210780213": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.165964+00:00",
-      "location": "New York, NY, United States",
-      "title": "J.P. Morgan Wealth Management - Vice President, CAO Artificial Intelligence Lead",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210780213"
-    },
     "JPMorgan Chase:210780216": {
       "alerted": false,
       "first_seen": "2026-08-30T21:59:40.001058+00:00",
@@ -133161,13 +133504,6 @@
       "title": "Part Time (20 Hours) Associate Banker, Fort Collins Branch, Fort Collins, CO",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210781125"
     },
-    "JPMorgan Chase:210781129": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166008+00:00",
-      "location": "Plano, TX, United States",
-      "title": "Senior Lead Infrastructure Engineer \u2013 Network Engineer",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210781129"
-    },
     "JPMorgan Chase:210781131": {
       "alerted": false,
       "first_seen": "2026-08-28T22:38:54.439244+00:00",
@@ -133181,13 +133517,6 @@
       "location": "Plano, TX, United States",
       "title": "Lead Technical Program Manager - Infrastructure Platform Integration",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210781134"
-    },
-    "JPMorgan Chase:210781140": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166050+00:00",
-      "location": "Plano, TX, United States",
-      "title": "Lead Infrastructure Engineer - Linux and VMWare System Admin",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210781140"
     },
     "JPMorgan Chase:210781141": {
       "alerted": false,
@@ -133209,13 +133538,6 @@
       "location": "Plano, TX, United States",
       "title": "Senior Lead Software Engineer \u2013 Full Stack/Infrastructure",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210781150"
-    },
-    "JPMorgan Chase:210781160": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166095+00:00",
-      "location": "Plano, TX, United States",
-      "title": "Senior Lead Software Engineer \u2013 Network Test Automation Platform",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210781160"
     },
     "JPMorgan Chase:210781161": {
       "alerted": false,
@@ -136696,13 +137018,6 @@
       "title": "2027 Financial Advisor Development Program - Full-Time Analyst (AZ)",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783245"
     },
-    "JPMorgan Chase:210783246": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889128+00:00",
-      "location": "Mumbai, Maharashtra, India",
-      "title": "Asset Wealth Management Sr Risk Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783246"
-    },
     "JPMorgan Chase:210783247": {
       "alerted": false,
       "first_seen": "2026-08-31T22:52:46.088651+00:00",
@@ -136898,13 +137213,6 @@
       "location": "Chicago, IL, United States",
       "title": "Marketing Operations Transformation Executive Director",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783375"
-    },
-    "JPMorgan Chase:210783379": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166146+00:00",
-      "location": "North Brunswick, NJ, United States",
-      "title": "Part Time (30 Hour) Associate Banker, North Brunswick Aaron Rd Branch, North Brunswick, NJ",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783379"
     },
     "JPMorgan Chase:210783384": {
       "alerted": false,
@@ -137340,13 +137648,6 @@
       "title": "Branch Operations Lead - Venice Market - Sarasota, FL",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783665"
     },
-    "JPMorgan Chase:210783670": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166188+00:00",
-      "location": "Worthington, OH, United States",
-      "title": "Relationship Banker - Columbus Central West - Columbus, OH",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783670"
-    },
     "JPMorgan Chase:210783671": {
       "alerted": false,
       "first_seen": "2026-10-19T23:02:11.291184+00:00",
@@ -137697,13 +137998,6 @@
       "title": "Part Time (30 hours) Associate Banker, Pacific Ave and Benjamin Holt Ave, Stockton, CA",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783845"
     },
-    "JPMorgan Chase:210783850": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166233+00:00",
-      "location": "Vernon Hills, IL, United States",
-      "title": "Associate Relationship Banker - Chicago North Suburbs -Vernon Hills, IL",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783850"
-    },
     "JPMorgan Chase:210783857": {
       "alerted": false,
       "first_seen": "2026-08-28T22:38:54.440803+00:00",
@@ -137857,13 +138151,6 @@
       "location": "Columbus, OH, United States",
       "title": "Virtual Banker III - Columbus, OH",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783916"
-    },
-    "JPMorgan Chase:210783917": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166272+00:00",
-      "location": "Jersey City, NJ, United States",
-      "title": "Lead Software Engineer - Agentic AI, Java/Python",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783917"
     },
     "JPMorgan Chase:210783918": {
       "alerted": false,
@@ -138124,26 +138411,12 @@
       "title": "Associate Banker, 30 Hours, Syracuse  Area - Multiple locations",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784024"
     },
-    "JPMorgan Chase:210784025": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166309+00:00",
-      "location": "NY, United States",
-      "title": "Business Support Management - Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784025"
-    },
     "JPMorgan Chase:210784029": {
       "alerted": false,
       "first_seen": "2026-08-28T12:40:06.894567+00:00",
       "location": "Bengaluru, Karnataka, India",
       "title": "Program Manager - Vendor Manager",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784029"
-    },
-    "JPMorgan Chase:210784030": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166344+00:00",
-      "location": "NY, United States",
-      "title": "Business Support Management - Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784030"
     },
     "JPMorgan Chase:210784038": {
       "alerted": false,
@@ -139517,13 +139790,6 @@
       "title": "Applied AI ML Lead",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784737"
     },
-    "JPMorgan Chase:210784739": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889185+00:00",
-      "location": "Seoul, Korea, Republic of",
-      "title": "Finance - Legal Entity Controller (12-month contract)",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784739"
-    },
     "JPMorgan Chase:210784740": {
       "alerted": false,
       "first_seen": "2026-08-28T12:40:06.894901+00:00",
@@ -139537,20 +139803,6 @@
       "location": "Hyderabad, Telangana, India",
       "title": "Software Engineer III",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784741"
-    },
-    "JPMorgan Chase:210784743": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889222+00:00",
-      "location": "Singapore, Singapore",
-      "title": "Technology Support III, Spread Credit Trading Floor",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784743"
-    },
-    "JPMorgan Chase:210784744": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889255+00:00",
-      "location": "Seoul, Korea, Republic of",
-      "title": "Finance Legal Entity Controller - Analyst",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784744"
     },
     "JPMorgan Chase:210784746": {
       "alerted": false,
@@ -139600,13 +139852,6 @@
       "location": "EDINBURGH, MIDLOTHIAN, United Kingdom",
       "title": "Complex Banking Ops Agent",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784765"
-    },
-    "JPMorgan Chase:210784769": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889291+00:00",
-      "location": "Central and Western, Hong Kong Island, Hong Kong",
-      "title": "International Private Bank, Analyst - China Market",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784769"
     },
     "JPMorgan Chase:210784770": {
       "alerted": false,
@@ -139663,13 +139908,6 @@
       "location": "Bengaluru, Karnataka, India",
       "title": "Product Management - Transformation- Vice President",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784785"
-    },
-    "JPMorgan Chase:210784790": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889335+00:00",
-      "location": "Bengaluru, Karnataka, India",
-      "title": "Program Management - Process Improvement - Strategic Transformation - Associate",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210784790"
     },
     "JPMorgan Chase:210784794": {
       "alerted": false,
@@ -140720,13 +140958,6 @@
       "location": "Metro Manila, National Capital Region, Philippines",
       "title": "Account Manager I - Lease End Consultancy (Consumer & Community Banking)",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210785155"
-    },
-    "JPMorgan Chase:210785158": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889378+00:00",
-      "location": "Sydney, NSW, Australia",
-      "title": "Equities Trading \u2013 Delta One \u2013 Analyst/Associate - Sydney",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210785158"
     },
     "JPMorgan Chase:210785159": {
       "alerted": false,
@@ -220122,13 +220353,6 @@
       "title": "Managing Consultant, Advisors & Consulting Services, Strategy & Transformation",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Sao-Paulo-Brazil/Managing-Consultant--Advisors---Consulting-Services--Strategy---Transformation_R-269626"
     },
-    "Mastercard:R-270981": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.887580+00:00",
-      "location": "Tokyo, Japan",
-      "title": "Digital Marketing Specialist, Advisors & Consulting Services",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Tokyo-Japan/Digital-Marketing-Specialist--Advisors---Consulting-Services_R-270981"
-    },
     "Mastercard:R-271288": {
       "alerted": false,
       "first_seen": "2026-09-01T01:29:29.568050+00:00",
@@ -221963,13 +222187,6 @@
       "title": "Vice President, Product Management, Agentic Commerce",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/New-York-City-New-York/Vice-President--Product-Management--Agentic-Commerce_R-286708"
     },
-    "Mastercard:R-286714": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.887544+00:00",
-      "location": "Singapore",
-      "title": "Director, Product Management - Tokenization",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Singapore/Director--Product-Management---Tokenization_R-286714"
-    },
     "Mastercard:R-286734": {
       "alerted": false,
       "first_seen": "2026-08-28T01:01:23.792214+00:00",
@@ -223076,13 +223293,6 @@
       "title": "Senior Data Engineer",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Atlanta-Georgia/Senior-Data-Engineer_R-288656"
     },
-    "Mastercard:R-288680": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.887474+00:00",
-      "location": "Kuala Lumpur, Malaysia",
-      "title": "Director, Consumer Marketing",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Kuala-Lumpur-Malaysia/Director--Consumer-Marketing_R-288680"
-    },
     "Mastercard:R-288688": {
       "alerted": false,
       "first_seen": "2026-09-14T16:36:43.343624+00:00",
@@ -223159,13 +223369,6 @@
       "location": "Purchase, New York",
       "title": "Director, Finance Business Partner",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Director--Finance-Business-Partner_R-288740"
-    },
-    "Mastercard:R-288752": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.887512+00:00",
-      "location": "St. Leonards, Australia",
-      "title": "Director, Authentication Product Management, Specialist Sales",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/St-Leonards-Australia/Director--Authentication-Product-Management--Specialist-Sales_R-288752"
     },
     "Mastercard:R-288760": {
       "alerted": false,
@@ -224055,13 +224258,6 @@
       "location": "Gurgaon, India",
       "title": "Associate Managing Consultant, Advisors & Consulting Services, Marketing",
       "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Gurgaon-India/Associate-Managing-Consultant--Advisors---Consulting-Services--Marketing_R-289424"
-    },
-    "Mastercard:R-289426": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.887444+00:00",
-      "location": "Kuala Lumpur, Malaysia",
-      "title": "Consultant, Specialized Product Delivery",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Kuala-Lumpur-Malaysia/Consultant--Specialized-Product-Delivery_R-289426"
     },
     "Mastercard:R-289429": {
       "alerted": false,
@@ -235809,20 +236005,6 @@
       "title": "Intern",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Wichita-Kansas-United-States-of-America/Intern_JR042919-1"
     },
-    "Morgan Stanley:JR042933": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885590+00:00",
-      "location": "Rochester, Michigan, United States of America",
-      "title": "Client Relationship Analyst",
-      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Rochester-Michigan-United-States-of-America/Client-Relationship-Analyst_JR042933"
-    },
-    "Morgan Stanley:JR042946": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885561+00:00",
-      "location": "Indianapolis, Indiana, United States of America",
-      "title": "Institutional Consulting Associate",
-      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Indianapolis-Indiana-United-States-of-America/Institutional-Consulting-Associate_JR042946"
-    },
     "Morgan Stanley:JR042961": {
       "alerted": false,
       "first_seen": "2026-09-08T21:27:21.737621+00:00",
@@ -238875,6 +239057,13 @@
       "title": "Client Service Associate",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Tyler-Texas-United-States-of-America/Client-Service-Associate_JR046045"
     },
+    "Morgan Stanley:JR046048": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668529+00:00",
+      "location": "New York, New York, United States of America",
+      "title": "Executive Director & Client Relationship Manager, Insurance",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Executive-Director---Client-Relationship-Manager--Insurance_JR046048"
+    },
     "Morgan Stanley:JR046053": {
       "alerted": false,
       "first_seen": "2026-11-04T21:50:45.606113+00:00",
@@ -239540,6 +239729,13 @@
       "title": "Wealth Management Analyst",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/San-Francisco-California-United-States-of-America/Wealth-Management-Analyst_JR047077"
     },
+    "Morgan Stanley:JR047078": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668307+00:00",
+      "location": "New York, New York, United States of America",
+      "title": "Private Wealth Management Registered Client Service Associate",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Private-Wealth-Management-Registered-Client-Service-Associate_JR047078-1"
+    },
     "Morgan Stanley:JR047121": {
       "alerted": false,
       "first_seen": "2026-11-25T02:18:07.480924+00:00",
@@ -239911,12 +240107,26 @@
       "title": "Client Service Associate",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Las-Vegas-Nevada-United-States-of-America/Client-Service-Associate_JR047776"
     },
+    "Morgan Stanley:JR047789": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668187+00:00",
+      "location": "Northfield, New Jersey, United States of America",
+      "title": "Market Manager",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Northfield-New-Jersey-United-States-of-America/Market-Manager_JR047789-1"
+    },
     "Morgan Stanley:JR047792": {
       "alerted": false,
       "first_seen": "2026-12-16T03:39:16.274838+00:00",
       "location": "Dublin, Ohio, United States of America",
       "title": "Wealth Management Associate",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Dublin-Ohio-United-States-of-America/Wealth-Management-Associate_JR047792"
+    },
+    "Morgan Stanley:JR047811": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668265+00:00",
+      "location": "Greenwood Village, Colorado, United States of America",
+      "title": "Registered Client Service Associate",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Greenwood-Village-Colorado-United-States-of-America/Registered-Client-Service-Associate_JR047811"
     },
     "Morgan Stanley:JR047819": {
       "alerted": false,
@@ -239953,6 +240163,13 @@
       "title": "Institutional Reporting Specialist - Associate / AVP - Purchase/New York/Arizona/Utah",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Purchase-New-York-United-States-of-America/Institutional-Reporting-Specialist---Associate---AVP---Purchase-New-York-Arizona-Utah_JR047880"
     },
+    "Morgan Stanley:JR047904": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668075+00:00",
+      "location": "5 Locations",
+      "title": "Institutional Client Coverage Muni Banker, Executive Director",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Alpharetta-Georgia-United-States-of-America/Institutional-Client-Coverage-Muni-Banker--Executive-Director_JR047904"
+    },
     "Morgan Stanley:JR047912": {
       "alerted": false,
       "first_seen": "2026-12-18T15:16:10.177690+00:00",
@@ -239960,12 +240177,26 @@
       "title": "Associate Mortgage Banker",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Dallas-Texas-United-States-of-America/Associate-Mortgage-Banker_JR047912-1"
     },
+    "Morgan Stanley:JR047914": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668157+00:00",
+      "location": "Wayzata, Minnesota, United States of America",
+      "title": "Client Relationship Analyst",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Wayzata-Minnesota-United-States-of-America/Client-Relationship-Analyst_JR047914"
+    },
     "Morgan Stanley:JR047932": {
       "alerted": false,
       "first_seen": "2026-12-18T15:16:10.177637+00:00",
       "location": "2 Locations",
       "title": "2027 Active Trader Relationship Manager",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Chicago-IL-10/XMLNAME-2027-Active-Trader-Relationship-Manager_JR047932"
+    },
+    "Morgan Stanley:JR047933": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668229+00:00",
+      "location": "Atlanta, Georgia, United States of America",
+      "title": "Private Wealth Management Wealth Management Associate",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Atlanta-Georgia-United-States-of-America/Private-Wealth-Management-Wealth-Management-Associate_JR047933-1"
     },
     "Morgan Stanley:JR047934": {
       "alerted": false,
@@ -239994,6 +240225,13 @@
       "location": "Singapore, Singapore",
       "title": "Investment Management - Trading Assistant, Associate, Singapore",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Singapore-Singapore/Investment-Management---Trading-Assistant--Associate--Singapore_JR047947"
+    },
+    "Morgan Stanley:JR047969": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668488+00:00",
+      "location": "New York, New York, United States of America",
+      "title": "MSIM \u2014 Vice President, Asset-Backed Finance (Investing)",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/MSIM---Vice-President--Asset-Backed-Finance--Investing-_JR047969-1"
     },
     "Morgan Stanley:PT-JR026816": {
       "alerted": false,
@@ -240813,13 +241051,6 @@
       "location": "New York, New York, United States of America",
       "title": "Internal Audit Director \u2013 Audit Practices Group",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Internal-Audit-Director---Audit-Practices-Group_PT-JR042829-1"
-    },
-    "Morgan Stanley:PT-JR042843": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885626+00:00",
-      "location": "2 Locations",
-      "title": "Product Manager Strategic Deposit Initiatives Vice President",
-      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Product-Manager-Strategic-Deposit-Initiatives-Vice-President_PT-JR042843"
     },
     "Morgan Stanley:PT-JR042853": {
       "alerted": false,
@@ -244475,12 +244706,33 @@
       "title": "Strategic Cyber Intelligence Analyst, Associate",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Singapore-Singapore/Strategic-Cyber-Intelligence-Analyst--Associate_PT-JR047747"
     },
+    "Morgan Stanley:PT-JR047808": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668122+00:00",
+      "location": "2 Locations",
+      "title": "Institutional Investment Platform Product Strategy - Vice President",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Purchase-New-York-United-States-of-America/Institutional-Investment-Platform-Product-Strategy---Vice-President_PT-JR047808"
+    },
     "Morgan Stanley:PT-JR047830": {
       "alerted": false,
       "first_seen": "2026-12-18T15:16:10.177305+00:00",
       "location": "Toronto, Canada",
       "title": "Morgan Stanley Wealth Management Canada Team Lead",
       "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Toronto-Canada/Morgan-Stanley-Wealth-Management-Canada-Team-Lead_PT-JR047830-1"
+    },
+    "Morgan Stanley:PT-JR047962": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668395+00:00",
+      "location": "New York, New York, United States of America",
+      "title": "MSIM \u2014 Asset-Backed Finance \u2014 Operations Associate/Senior Associate",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/MSIM---Asset-Backed-Finance---Operations-Associate-Senior-Associate_PT-JR047962"
+    },
+    "Morgan Stanley:PT-JR047963": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.668443+00:00",
+      "location": "New York, New York, United States of America",
+      "title": "MSIM \u2014 Asset-Backed Finance \u2014 Investment Analyst/Associate",
+      "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/MSIM---Asset-Backed-Finance---Investment-Analyst-Associate_PT-JR047963"
     },
     "NVIDIA:JR1968313": {
       "alerted": false,
@@ -248773,13 +249025,6 @@
       "title": "Senior Compute System Software Engineer",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Compute-System-Software-Engineer_JR2022574"
     },
-    "NVIDIA:JR2022599": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885661+00:00",
-      "location": "China, Shanghai",
-      "title": "System Software Engineer - Autonomous Vehicles",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/System-Software-Engineer---Autonomous-Vehicles_JR2022599"
-    },
     "NVIDIA:JR2022611": {
       "alerted": false,
       "first_seen": "2026-08-29T03:51:49.313778+00:00",
@@ -248800,13 +249045,6 @@
       "location": "US, CA, Santa Clara",
       "title": "Silicon Validation Engineer",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Silicon-Validation-Engineer_JR2022641"
-    },
-    "NVIDIA:JR2022659": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885844+00:00",
-      "location": "2 Locations",
-      "title": "Solutions Architect, CSP GTM",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/France-Remote/Solutions-Architect--CSP-GTM_JR2022659"
     },
     "NVIDIA:JR2022694": {
       "alerted": false,
@@ -249277,13 +249515,6 @@
       "title": "Senior Design for Manufacturing Mechanical Engineer",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Senior-Design-for-Manufacturing-Mechanical-Engineer_JR2023591"
     },
-    "NVIDIA:JR2023604": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885881+00:00",
-      "location": "2 Locations",
-      "title": "Principal Software Engineer, Retail and CPG Platform Architecture",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Software-Engineer--Retail-and-CPG-Platform-Architecture_JR2023604"
-    },
     "NVIDIA:JR2023609": {
       "alerted": false,
       "first_seen": "2026-09-23T21:40:04.170096+00:00",
@@ -249577,13 +249808,6 @@
       "location": "2 Locations",
       "title": "Senior Deep Learning Solution Architect",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/Senior-Deep-Learning-Solution-Architect_JR2024043"
-    },
-    "NVIDIA:JR2024045": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885692+00:00",
-      "location": "2 Locations",
-      "title": "Senior Deep Learning Solution Architect",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Beijing/Senior-Deep-Learning-Solution-Architect_JR2024045"
     },
     "NVIDIA:JR2024051": {
       "alerted": false,
@@ -249914,13 +250138,6 @@
       "title": "Director, Public Sector Sales - EMEA",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Director--Public-Sector-Sales---EMEA_JR2024220"
     },
-    "NVIDIA:JR2024228": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885722+00:00",
-      "location": "India, Bengaluru",
-      "title": "Front-End Integration Engineer",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Front-End-Integration-Engineer_JR2024228"
-    },
     "NVIDIA:JR2024254": {
       "alerted": false,
       "first_seen": "2026-09-10T20:06:28.909345+00:00",
@@ -250018,13 +250235,6 @@
       "location": "Mexico, Remote",
       "title": "Director, Government Affairs - Latin America",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Mexico-Remote/Director--Government-Affairs---Latin-America_JR2024314"
-    },
-    "NVIDIA:JR2024318": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885817+00:00",
-      "location": "5 Locations",
-      "title": "Senior System Software Engineer",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Senior-System-Software-Engineer_JR2024318"
     },
     "NVIDIA:JR2024319": {
       "alerted": false,
@@ -250474,13 +250684,6 @@
       "title": "Senior Solutions Architect, Higher Education and Research",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/UK-Remote/Senior-Solutions-Architect--Higher-Education-and-Research_JR2024526"
     },
-    "NVIDIA:JR2024527": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885788+00:00",
-      "location": "3 Locations",
-      "title": "Senior Developer Relations Manager, Energy",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/UK-Remote/Senior-Developer-Relations-Manager--Energy_JR2024527"
-    },
     "NVIDIA:JR2024529": {
       "alerted": false,
       "first_seen": "2026-09-02T21:16:34.108856+00:00",
@@ -250557,13 +250760,6 @@
       "location": "4 Locations",
       "title": "Senior Software and System Architect",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-and-System-Architect_JR2024565"
-    },
-    "NVIDIA:JR2024570": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.885757+00:00",
-      "location": "2 Locations",
-      "title": "Senior Distributed Software Engineer, Golang - DGX Cloud",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Distributed-Software-Engineer--Golang---DGX-Cloud_JR2024570-1"
     },
     "NVIDIA:JR2024574": {
       "alerted": false,
@@ -263522,6 +263718,13 @@
       "title": "Senior Java Acceleration Engineer",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Italy-Remote/Senior-Java-Acceleration-Engineer_JR2031755"
     },
+    "NVIDIA:JR2031794": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.670377+00:00",
+      "location": "3 Locations",
+      "title": "Senior Manager, Export Controls and Regulatory Compliance",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Manager--Export-Controls-and-Regulatory-Compliance_JR2031794"
+    },
     "NVIDIA:JR2031797": {
       "alerted": false,
       "first_seen": "2026-12-17T15:26:56.272284+00:00",
@@ -266272,13 +266475,6 @@
       "location": "Ontario - Remote",
       "title": "Program Manager, Critical Harm Operations - Toronto",
       "url": "https://jobs.ashbyhq.com/openai/3c273445-0166-4d79-9a09-355629b43cc5"
-    },
-    "OpenAI:3c5ebd43-1f83-422b-9e44-94b96bc8e4e0": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888573+00:00",
-      "location": "San Francisco",
-      "title": "Product Marketing Lead, Executive Engagement",
-      "url": "https://jobs.ashbyhq.com/openai/3c5ebd43-1f83-422b-9e44-94b96bc8e4e0"
     },
     "OpenAI:3c67f712-697d-48d8-b05c-01be896e61da": {
       "alerted": false,
@@ -272832,13 +273028,6 @@
       "title": "Growth Marketing Manager, SMB Ads",
       "url": "https://jobs.ashbyhq.com/openai/dc503400-f7a8-4ad4-b50b-b33d2d12cc2d"
     },
-    "OpenAI:dc5a7877-5bc3-4366-90d4-8370cc11d44e": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.888099+00:00",
-      "location": "S\u00e3o Paulo",
-      "title": "South America Lead, Global Affairs (Sao Paulo)",
-      "url": "https://jobs.ashbyhq.com/openai/dc5a7877-5bc3-4366-90d4-8370cc11d44e"
-    },
     "OpenAI:dc79ee90-98f5-41f1-b408-5861cb433612": {
       "alerted": false,
       "first_seen": "2026-10-27T23:58:46.955250+00:00",
@@ -278733,6 +278922,13 @@
       "title": "Manager, Third Party Risk",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Manager--Third-Party-Risk_R0138948"
     },
+    "PayPal:R0138949": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671881+00:00",
+      "location": "Central Singapore, Singapore",
+      "title": "Staff Software Engineer",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Central-Singapore-Singapore/Staff-Software-Engineer_R0138949-1"
+    },
     "PayPal:R0138951": {
       "alerted": false,
       "first_seen": "2026-11-22T01:41:12.727657+00:00",
@@ -280314,6 +280510,13 @@
       "location": "Mexico City, Ciudad de Mexico, Mexico",
       "title": "Sr Manager, Compliance Investigations",
       "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Mexico-City-Ciudad-de-Mexico-Mexico/Sr-Manager--Compliance-Investigations_R0139659"
+    },
+    "PayPal:R0139671": {
+      "alerted": false,
+      "first_seen": "2026-12-20T02:18:35.671914+00:00",
+      "location": "4 Locations",
+      "title": "Senior Product Manager",
+      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Senior-Product-Manager_R0139671-1"
     },
     "PayPal:R0139674": {
       "alerted": false,
@@ -284430,13 +284633,6 @@
       "location": "Vienna",
       "title": "Digital Lending Business Analyst (w/m/d) Domain Expert - Technology Consulting",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Vienna/Digital-Lending-Business-Analyst--w-m-d--Domain-Expert---Technology-Consulting_754868WD"
-    },
-    "PwC (Campus):754978WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166378+00:00",
-      "location": "Lima",
-      "title": "Practicante de Tax Audit",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Lima/Practicante-de-Tax-Audit_754978WD"
     },
     "PwC (Campus):755061WD": {
       "alerted": false,
@@ -296492,13 +296688,6 @@
       "title": "IN__Director_FS GCC Business Transformation Consulting _OC FS Tech_Advisory_Bangalore",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Bengaluru-Millenia/IN-Sr-Manager-Gen-AI-Modernization-Mainframe--OC-FS-Tech-Advisory-Bangalore_747674WD-1"
     },
-    "PwC (Experienced):747724WD": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889503+00:00",
-      "location": "Bangkok",
-      "title": "Secretary",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Bangkok/Secretary_747724WD-1"
-    },
     "PwC (Experienced):747794WD": {
       "alerted": false,
       "first_seen": "2026-11-10T23:26:04.540680+00:00",
@@ -298039,13 +298228,6 @@
       "title": "IN_Senior Associate_ Azure_Data and Analytics_Advisory_Bangalore",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Bengaluru-Millenia/IN-Senior-Associate--Azure-Data-and-Analytics-Advisory-Bangalore_755167WD"
     },
-    "PwC (Experienced):755169WD": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889415+00:00",
-      "location": "Gurugram 10 C",
-      "title": "IN-Sr Associate_SAP ABAP _ SAP _ Advisory _PAN INDIA",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Gurugram-10-C/IN-Sr-Associate-SAP-ABAP---SAP---Advisory--PAN-INDIA_755169WD-1"
-    },
     "PwC (Experienced):755175WD": {
       "alerted": false,
       "first_seen": "2026-08-29T15:14:20.700354+00:00",
@@ -298172,13 +298354,6 @@
       "title": "Skatter\u00e5dgiver - Er du vores nye kollega i Compliance & Wealth i PwC?",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Copenhagen/Skatterdgiver---Er-du-vores-nye-kollega-i-Compliance---Wealth-i-PwC-_755266WD"
     },
-    "PwC (Experienced):755271WD": {
-      "alerted": false,
-      "first_seen": "2026-08-26T23:41:58.166414+00:00",
-      "location": "Brussels",
-      "title": "Senior Associate Quality Management",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Brussels/Senior-Associate-Quality-Management_755271WD"
-    },
     "PwC (Experienced):755278WD": {
       "alerted": false,
       "first_seen": "2026-08-27T16:24:25.515783+00:00",
@@ -298193,26 +298368,12 @@
       "title": "Global Strategic Communications & Change, Media Relations and Leadership Visibility, Senior Manager",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Singapore/Global-Strategic-Communications---Change--Media-Relations-and-Leadership-Visibility--Senior-Manager_755291WD-2"
     },
-    "PwC (Experienced):755303WD": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889479+00:00",
-      "location": "Melaka",
-      "title": "Senior Manager - Assurance (Melaka)",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Melaka/Senior-Manager---Assurance--Melaka-_755303WD"
-    },
     "PwC (Experienced):755304WD": {
       "alerted": false,
       "first_seen": "2026-08-28T01:01:23.803397+00:00",
       "location": "Makati",
       "title": "Technology and Workforce Transformation Trainee",
       "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Makati/Technology-and-Workforce-Transformation-Trainee_755304WD"
-    },
-    "PwC (Experienced):755316WD": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.889448+00:00",
-      "location": "Kuala Lumpur",
-      "title": "Senior Associate - Office of General Counsel",
-      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Kuala-Lumpur/Senior-Associate---Office-of-General-Counsel_755316WD"
     },
     "PwC (Experienced):755329WD": {
       "alerted": false,
@@ -317289,13 +317450,6 @@
       "title": "Recruiting Coordinator (Contract)",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Recruiting-Coordinator--Contract-_JR341439"
     },
-    "Salesforce:JR341442": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498442+00:00",
-      "location": "2 Locations",
-      "title": "Global Paid Search Senior Manager",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Seattle/Global-Paid-Search-Senior-Manager_JR341442-1"
-    },
     "Salesforce:JR341552": {
       "alerted": false,
       "first_seen": "2026-10-02T08:51:57.711370+00:00",
@@ -318801,13 +318955,6 @@
       "title": "Business Development Representative",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR351732"
     },
-    "Salesforce:JR351742": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498927+00:00",
-      "location": "Singapore - Singapore",
-      "title": "Sales Development Representative, Thailand Market",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/Sales-Development-Representative--Thailand-Market_JR351742-1"
-    },
     "Salesforce:JR351752": {
       "alerted": false,
       "first_seen": "2026-10-13T11:05:27.550974+00:00",
@@ -319249,13 +319396,6 @@
       "title": "Account Executive, Agentforce Marketing",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Japan---Tokyo/Account-Executive--Agentforce-Marketing_JR354346"
     },
-    "Salesforce:JR354348": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498965+00:00",
-      "location": "Singapore - Singapore",
-      "title": "Sales Development Representative, Indonesia market",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Singapore---Singapore/Sales-Development-Representative--Indonesia-market_JR354348"
-    },
     "Salesforce:JR354363": {
       "alerted": false,
       "first_seen": "2026-10-06T19:47:29.257117+00:00",
@@ -319620,13 +319760,6 @@
       "title": "Senior Technical Program Manager, IT Experience Engineering",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Senior-Technical-Program-Manager--IT-Experience-Engineering_JR355624"
     },
-    "Salesforce:JR355654": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498769+00:00",
-      "location": "6 Locations",
-      "title": "Human Centered Change Director",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Remote/Human-Centered-Change-Director_JR355654"
-    },
     "Salesforce:JR355697": {
       "alerted": false,
       "first_seen": "2026-09-11T13:45:37.567510+00:00",
@@ -319942,13 +320075,6 @@
       "title": "SMB UKI Account Executive - English Speaker",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/SMB-UKI-Account-Executive---English-Speaker_JR356685"
     },
-    "Salesforce:JR356688": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.883520+00:00",
-      "location": "India - Hyderabad",
-      "title": "Software Engineering MTS",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR356688"
-    },
     "Salesforce:JR356730": {
       "alerted": false,
       "first_seen": "2026-09-03T14:31:38.167154+00:00",
@@ -320019,40 +320145,12 @@
       "title": "Employee Learning & Onboarding Coordinator - [\uc7a5\uc560\uc778\ucc44\uc6a9, People with disabilities]",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Korea-Republic-of---Seoul/Employee-Learning---Onboarding-Coordinator_JR356809"
     },
-    "Salesforce:JR356817": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498847+00:00",
-      "location": "India - Hyderabad",
-      "title": "Lead Technical Product Owner, Agentic Transformation",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Lead-Technical-Product-Owner--Agentic-Transformation_JR356817"
-    },
-    "Salesforce:JR356821": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498807+00:00",
-      "location": "United Kingdom - London",
-      "title": "Named Account Executive - Water & Utilities",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Named-Account-Executive---Water---Utilities_JR356821"
-    },
     "Salesforce:JR356824": {
       "alerted": false,
       "first_seen": "2026-09-02T15:08:50.869311+00:00",
       "location": "France - Paris",
       "title": "Forward Deployed Engineer - Global Public Sector",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Forward-Deployed-Engineer---Global-Public-Sector_JR356824"
-    },
-    "Salesforce:JR356833": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498508+00:00",
-      "location": "India - Hyderabad",
-      "title": "Software Engineering MTS",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR356833"
-    },
-    "Salesforce:JR356834": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498578+00:00",
-      "location": "India - Hyderabad",
-      "title": "Software Engineering MTS",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR356834"
     },
     "Salesforce:JR356908": {
       "alerted": false,
@@ -320124,13 +320222,6 @@
       "title": "Field CTO, Data Governance and MDM, Data Foundations",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Field-CTO--Data-Governance-and-MDM--Data-Foundations_JR357121"
     },
-    "Salesforce:JR357128": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.499002+00:00",
-      "location": "India - Gurgaon",
-      "title": "Specialist Account Executive - Slack",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Specialist-Account-Executive---Slack_JR357128"
-    },
     "Salesforce:JR357138": {
       "alerted": false,
       "first_seen": "2026-08-28T12:40:06.882674+00:00",
@@ -320145,26 +320236,12 @@
       "title": "Cloud Account Executive (covering Poland/ EMEA growth markets)",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive--covering-Poland--EMEA-growth-markets-_JR357145"
     },
-    "Salesforce:JR357157": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498474+00:00",
-      "location": "Italy - Rome",
-      "title": "Account Executive-2",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Italy---Rome/Account-Executive-2_JR357157"
-    },
     "Salesforce:JR357163": {
       "alerted": false,
       "first_seen": "2026-09-01T12:02:09.346643+00:00",
       "location": "United Kingdom - London",
       "title": "Named Account Executive - HLS",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Named-Account-Executive---HLS_JR357163-1"
-    },
-    "Salesforce:JR357178": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498545+00:00",
-      "location": "2 Locations",
-      "title": "Digital Account Executive - Public Sector",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Italy---Rome/Digital-Account-Executive---Public-Sector_JR357178"
     },
     "Salesforce:JR357243": {
       "alerted": false,
@@ -320193,13 +320270,6 @@
       "location": "2 Locations",
       "title": "Software Engineer, DNS & Cloud Infrastructure",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Software-Engineer--DNS---Cloud-Infrastructure_JR357256"
-    },
-    "Salesforce:JR357259": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498660+00:00",
-      "location": "3 Locations",
-      "title": "Enterprise Security Senior Analyst, Security Partner",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/New-York---New-York/Enterprise-Security-Senior-Analyst--Security-Partner_JR357259"
     },
     "Salesforce:JR357265": {
       "alerted": false,
@@ -320327,13 +320397,6 @@
       "title": "Principal Solution Engineer",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Principal-Solution-Engineer_JR357432"
     },
-    "Salesforce:JR357445": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498733+00:00",
-      "location": "California - San Francisco",
-      "title": "Tax Senior Analyst",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Tax-Senior-Analyst_JR357445"
-    },
     "Salesforce:JR357453": {
       "alerted": false,
       "first_seen": "2026-09-16T18:29:47.519468+00:00",
@@ -320432,13 +320495,6 @@
       "title": "ES Workday Operations Analyst",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/ES-Workday-Operations-Analyst_JR357580"
     },
-    "Salesforce:JR357581": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498370+00:00",
-      "location": "Rhode Island - Remote",
-      "title": "Life Sciences Portfolio Insights Analyst",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Rhode-Island---Remote/Life-Sciences-Portfolio-Insights-Analyst_JR357581-1"
-    },
     "Salesforce:JR357584": {
       "alerted": false,
       "first_seen": "2026-08-28T01:01:23.782754+00:00",
@@ -320487,13 +320543,6 @@
       "location": "2 Locations",
       "title": "Business Operations Analyst - Public Sector",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Business-Operations-Analyst---Public-Sector_JR357627"
-    },
-    "Salesforce:JR357632": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.883562+00:00",
-      "location": "Korea, Republic of - Seoul",
-      "title": "Productivity Specialist - [\uc7a5\uc560\uc778\ucc44\uc6a9, People with disabilities]",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Korea-Republic-of---Seoul/Productivity-Specialist------People-with-disabilities-_JR357632-1"
     },
     "Salesforce:JR357653": {
       "alerted": false,
@@ -320663,13 +320712,6 @@
       "title": "Solution Engineer - Agentforce Service (Service Cloud)",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Japan---Tokyo/Solution-Engineer---Agentforce-Service--Service-Cloud-_JR357848"
     },
-    "Salesforce:JR357849": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498887+00:00",
-      "location": "Italy - Milan",
-      "title": "Prime Named Account Executive - Data Foundation",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Italy---Milan/Prime-Named-Account-Executive---Data-Foundation_JR357849"
-    },
     "Salesforce:JR357859": {
       "alerted": false,
       "first_seen": "2026-09-01T12:02:09.346426+00:00",
@@ -320726,20 +320768,6 @@
       "title": "Vulnerability Response Engineer",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Vulnerability-Response-Engineer_JR357894-1"
     },
-    "Salesforce:JR357901": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498701+00:00",
-      "location": "3 Locations",
-      "title": "Services Sales - Account Partner Director/Senior Director",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois---Chicago-Metro---Remote/Services-Sales---Account-Partner-Director-Senior-Director_JR357901"
-    },
-    "Salesforce:JR357909": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498620+00:00",
-      "location": "Ireland - Dublin",
-      "title": "Small Business UKI Account Executive - English Speaker",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Small-Business-UKI-Account-Executive---English-Speaker_JR357909-1"
-    },
     "Salesforce:JR357918": {
       "alerted": false,
       "first_seen": "2026-09-02T21:16:34.107907+00:00",
@@ -320775,26 +320803,12 @@
       "title": "Software Engineering MTS",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS_JR357929"
     },
-    "Salesforce:JR357933": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498331+00:00",
-      "location": "United Kingdom - London",
-      "title": "Data360 FDE",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Data360-FDE_JR357933-1"
-    },
     "Salesforce:JR357940": {
       "alerted": false,
       "first_seen": "2026-09-16T18:29:47.519390+00:00",
       "location": "Ireland - Dublin",
       "title": "Apprentice",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Ireland---Dublin/Apprentice_JR357940"
-    },
-    "Salesforce:JR357941": {
-      "alerted": false,
-      "first_seen": "2026-08-27T16:24:25.498405+00:00",
-      "location": "United Kingdom - London",
-      "title": "Agentforce Operations FDE",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom---London/Agentforce-Operations-FDE_JR357941"
     },
     "Salesforce:JR357947": {
       "alerted": false,
@@ -343168,13 +343182,6 @@
       "title": "Sales Manager, SoEU, SMB",
       "url": "https://stripe.com/jobs/search?gh_jid=8141677"
     },
-    "Stripe:8141829": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.883860+00:00",
-      "location": "Singapore",
-      "title": "Enterprise Support Specialist (Mandarin Speaking)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8141829"
-    },
     "Stripe:8142077": {
       "alerted": false,
       "first_seen": "2026-08-31T22:52:46.080401+00:00",
@@ -343265,13 +343272,6 @@
       "location": "Chicago, IL",
       "title": "Solutions Architect, SMB",
       "url": "https://stripe.com/jobs/search?gh_jid=8144256"
-    },
-    "Stripe:8144262": {
-      "alerted": false,
-      "first_seen": "2026-08-27T05:03:49.884269+00:00",
-      "location": "SF, NY, Remote",
-      "title": "Specialist Solutions Architect, Data",
-      "url": "https://stripe.com/jobs/search?gh_jid=8144262"
     },
     "Stripe:8144264": {
       "alerted": false,
