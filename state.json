@@ -26257,6 +26257,13 @@
       "title": "Applied Scientist II, AGI Science",
       "url": "https://www.amazon.jobs/en/jobs/10637071/applied-scientist-ii-agi-science"
     },
+    "Amazon:10637086": {
+      "alerted": false,
+      "first_seen": "2026-12-24T20:50:47.778366+00:00",
+      "location": "Dallas, Texas, USA",
+      "title": "Software Dev Engineer II - AMZ10646202",
+      "url": "https://www.amazon.jobs/en/jobs/10637086/software-dev-engineer-ii-amz10646202"
+    },
     "Amazon:10637096": {
       "alerted": false,
       "first_seen": "2026-12-24T08:06:33.911003+00:00",
@@ -26347,6 +26354,27 @@
       "location": "SGP",
       "title": "Senior FDE Manager,  AWS Forward Deployed Engineering",
       "url": "https://www.amazon.jobs/en/jobs/10637345/senior-fde-manager-aws-forward-deployed-engineering"
+    },
+    "Amazon:10637544": {
+      "alerted": false,
+      "first_seen": "2026-12-24T20:50:47.778503+00:00",
+      "location": "New York, New York, USA",
+      "title": "Senior Software Development Engineer, FAIM (Full Funnel Agentic Intelligence and Models)",
+      "url": "https://www.amazon.jobs/en/jobs/10637544/senior-software-development-engineer-faim-full-funnel-agentic-intelligence-and-models"
+    },
+    "Amazon:10637561": {
+      "alerted": true,
+      "first_seen": "2026-12-24T20:50:47.778457+00:00",
+      "location": "Seattle, Washington, USA",
+      "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+      "url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us"
+    },
+    "Amazon:10637587": {
+      "alerted": false,
+      "first_seen": "2026-12-24T20:50:47.778542+00:00",
+      "location": "Redmond, Washington, USA",
+      "title": "Senior Software Development Engineer, Software Defined Network Agent ",
+      "url": "https://www.amazon.jobs/en/jobs/10637587/senior-software-development-engineer-software-defined-network-agent"
     },
     "Anthropic:4017331008": {
       "alerted": false,
@@ -136409,26 +136437,12 @@
       "title": "Lead Software Engineer - Java, AWS",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783964"
     },
-    "JPMorgan Chase:210783974": {
-      "alerted": false,
-      "first_seen": "2026-08-28T22:38:54.441194+00:00",
-      "location": "LONDON, LONDON, United Kingdom",
-      "title": "Business Enablement - Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783974"
-    },
     "JPMorgan Chase:210783975": {
       "alerted": false,
       "first_seen": "2026-09-18T17:25:56.492581+00:00",
       "location": "Bengaluru, Karnataka, India",
       "title": "Software Engineer III - Backend & Cloud Engineering (Python/Golang/Java, AWS, Terraform)",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783975"
-    },
-    "JPMorgan Chase:210783979": {
-      "alerted": false,
-      "first_seen": "2026-08-28T22:38:54.441235+00:00",
-      "location": "Milan, Italy",
-      "title": "Human Resources Global Operations - Southern Europe (EMEA) - Vice President",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783979"
     },
     "JPMorgan Chase:210783992": {
       "alerted": false,
@@ -136437,26 +136451,12 @@
       "title": "Credit Monitoring - Product Owner- Vice President",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783992"
     },
-    "JPMorgan Chase:210783995": {
-      "alerted": false,
-      "first_seen": "2026-08-28T22:38:54.441163+00:00",
-      "location": "Montclair, NJ, United States",
-      "title": "Associate Banker, 30 Hours, Passaic Essex Market  Area - Multiple locations",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783995"
-    },
     "JPMorgan Chase:210783996": {
       "alerted": false,
       "first_seen": "2026-09-07T18:47:52.838258+00:00",
       "location": "LONDON, LONDON, United Kingdom",
       "title": "Payments - Fintech Sales \u2013 Vice President - London",
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783996"
-    },
-    "JPMorgan Chase:210783997": {
-      "alerted": false,
-      "first_seen": "2026-08-28T22:38:54.441273+00:00",
-      "location": "Union, NJ, United States",
-      "title": "Associate Banker, 30 Hours, Union Essex  Area - Multiple locations",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002?job=210783997"
     },
     "JPMorgan Chase:210783998": {
       "alerted": false,
